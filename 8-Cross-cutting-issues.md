@@ -7,4 +7,4 @@ We have this problem because strings, exceptions, system errors, logging, operat
 I considered this issue and settled on "UTF-8 everywhere" as a consistent and reasonable character encoding policy.
 I wont preach about it, The cost is low, and the value high, so its a no brainer for me. You can judge value for yourself by looking at this sample. 
 
-To understand the 'rules' that apply, look at [10. How to do text on windows](http://utf8everywhere.org/)
+To understand the 'rules' that apply, look at [UTF-8 Manifesto](http://utf8everywhere.org/), and skip to _**10. How to do text on windows**_.
