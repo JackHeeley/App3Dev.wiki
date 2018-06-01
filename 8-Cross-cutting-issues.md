@@ -28,3 +28,4 @@ The proportion of project code that can be classified as 'client code' of course
 
 **Client code should not make direct calls to operating system specific functions. Instead encapsulate these in an object or objects that expose a _pure ansi C++ / UTF-8 everywhere_ interface.**
 
+_N.B. Visual studio has compiler setting that can check and enforce pure ansi c++ for parts of your solution. I haven't used these settings in this sample._
