@@ -14,4 +14,7 @@ To fully understand the 'rules' that apply, look at [UTF-8 Manifesto](http://utf
 
 Whats missing in the reference above, is that while the _**program**_ is good to go, the **_windows console_** still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to recofigure _Windows_ (the console output and stream buffering). This is not difficult, and to see how, look at [main.cpp](https://github.com/JackHeeley/App3Dev/blob/master/SampleProgram/Main.cpp) and read the comment at start of _**main()**_.
 
+## Provide wrapper objects for _exceptions_, _system errors_ and _logging_
+
+This decouples the implementation from the client code, and is a big help source-level code reuse. You wont have hundreds of lines to revise before you can even assess the suitability of client code. You can supply a different wrapper object implementation for these three objects - one that matches your environment or project standards or personal taste.
 
