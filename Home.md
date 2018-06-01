@@ -16,6 +16,6 @@ This will identify explain and evangelize aspects of "best practice" that I have
 
 ## Acknowledgments
 
-I wish to acknowledge two snippets of template as not my original work. One is "spimple.hpp" (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This far surpassed my own efforts to code the PIMPL idiom. The other is mmf_vector.hpp which provides a custom allocator. This is strongly modelled on "myalloc.hpp" from _The C++ Standard Library - A Tutorial and Reference by Nicolai M. Josuttis 1999._ 
+I wish to prominently acknowledge two snippets of template code as not my original work. One is "spimple.hpp" (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This far surpassed my own efforts to code the PIMPL idiom. The other is mmf_vector.hpp which provides a custom allocator. This is strongly modelled on "myalloc.hpp" from _The C++ Standard Library - A Tutorial and Reference by Nicolai M. Josuttis 1999._ 
 
 The namespace "fox" (applied to some generic reusable objects) has no significance, and does not imply any link to an employer past or present. This material has all been authored in a private capacity, and is now being made freely available under licence conditions.
