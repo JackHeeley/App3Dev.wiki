@@ -16,5 +16,13 @@ Whats missing in the reference above, is that while the _**program**_ is good to
 
 ## Provide wrapper objects for _exceptions_, _system errors_ and _logging_
 
-This decouples the implementation from the client code, and is a big help source-level code reuse. You wont have hundreds of lines to revise before you can even assess the suitability of client code. You can supply a different wrapper object implementation for these three objects - one that matches your environment or project standards or personal taste.
+This decouples the implementation from the client code, and is a big help for source-level code reuse. You wont have hundreds of lines to revise before you can even assess the suitability of some candidate solution. You can supply a different wrapper object implementation for these three objects - one that matches your environment or project standards or personal taste.
+
+## Avoid naked operating system calls
+
+My usual aim is that client code should be (ideally perfect) pure ANSI C++14 or 17, so that source is "platform ready" to be exploited outside the domain for which it was originally written and hosted. The proportion of project code that can be classified as 'client code' varies considerably. For this to work the client code can't scatter direct calls to (say) windows all over the place. In App3Dev client code is tiny and you .
+
+This is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A low initial cost, low (not zero) porting cost, and some duplicated maintenance _if_ code is ported, is just a form of _practical economy_.
+
+ 
 
