@@ -20,9 +20,12 @@ This decouples the implementation from the client code, and is a big help for so
 
 ## Avoid naked operating system calls
 
-My usual aim is that client code should be (ideally perfect) pure ANSI C++14 or 17, so that source is "platform ready" to be exploited outside the domain for which it was originally written and hosted. The proportion of project code that can be classified as 'client code' varies considerably. For this to work the client code can't scatter direct calls to (say) windows all over the place. In App3Dev client code is tiny and you .
+My usual aim is that client code should be (ideally perfect) pure ANSI C++14 or 17, so that _source_ is "platform ready" to be exploited outside the domain for which it was originally written and hosted. 9 out of 10 cases wont be ported anyway so unless you know for sure in advance, why get hung up?
 
-This is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A low initial cost, low (not zero) porting cost, and some duplicated maintenance _if_ code is ported, is just a form of _practical economy_.
+"Platform ready" is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A low initial cost, low (but not zero) porting cost, and some duplicated testing and maintenance _if_ code is ported, is just a prudent form of _practical economy_.
+
+The proportion of project code that can be classified as 'client code' will vary considerably. For this to work, client code should never just scatter direct calls to windows wherever it is convenient. In App3Dev client code is tiny, just main.cpp, and you could be forgiven for missing the _discipline_ I'm advocating here. That's especially true since there are two TODO comments in main, where I haven't followed my own advice.
+
 
  
 
