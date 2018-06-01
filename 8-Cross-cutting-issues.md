@@ -8,3 +8,7 @@ I considered this issue and settled on "UTF-8 everywhere" as a consistent and re
 I wont preach about it, The cost is low, and the value high, so its a no brainer for me. You can judge value for yourself by looking at this sample. 
 
 To understand the 'rules' that apply, look at [UTF-8 Manifesto](http://utf8everywhere.org/), and skip to _**10. How to do text on windows**_.
+
+Whats missing in the reference above, is that while the program is good to go, the _windows console_ still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to recofigure the console output and stream buffering. See [main.cpp](https://github.com/JackHeeley/App3Dev/blob/master/SampleProgram/Main.cpp) (comment at start of main).
+
+
