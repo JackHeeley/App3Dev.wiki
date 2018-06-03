@@ -1,4 +1,4 @@
-# Lessons and Examples
+# Lessons and examples
 
 I found modern C++ impossible to learn on the job. There are far too many differences where it is all too easy to fall back on what you already know, rather than really research and understand the new improved way. When you try, the new ways hits you with 'gotchas' (if you are lucky) and more challenging error messages, or just doesn't work as (you thought was) advertised. This experience, over months of free time, left me tearing my hair out more than once. If you add a boss or a customer breathing down your neck to this mixture, then book a trip to the happy farm as well.
 
