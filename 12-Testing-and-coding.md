@@ -1,3 +1,28 @@
 # 12 Testing and coding guidance
 
-To be supplied...
+Testing and coding are _a single integrated process_. There is no boundary. This concept is known as [test driven development](https://en.wikipedia.org/wiki/Test-driven_development). To exploit this concept, you need to start unit testing almost _before_ you write a line of code. For this you need a unit testing support that delivers the test capability you expect (and can immediately use) without _testing_ becoming yet another obstacle to getting started. 
+
+Microsoft tooling offers unit test frameworks that integrate well with their development tooling, and are aligned with future planning for development tooling. Unless one of the many plug-in alternatives is light years ahead in features or capabilities, then its a no brainer to align with the test framework solution that will still be here in ten years. Sadly the other vendor test facilities can only claim slight advantages that comr at the price of adopting a unique test _dialect_ (vendor lock) in test code.
+
+Only a few years ago, Visual Studio Developers, were indeed let down badly, and ended up with a legacy of unportable test code that we could only throw away, but I hope this experience has readied the Microsoft unit test framework for the future, and is now something less likely to repeat in the near future.
+
+## Challenges and responses
+
+The challenges we face are:
+
+* Start unit testing at the same time that you start developing
+* Select a unit testing framework that will stand the test of time
+* Accommodate your answer to cross-cutting issues in unit tests
+
+I suggest, and App3Dev demonstrates (with successes and limitations that you can evaluate for yourself) the following response: 
+
+* Adopt Microsoft's unit testing framework, supplimented by _utf8_assert.hpp_
+* Write and maintain unit tests to prove new code, _inclusive within the code development budget_, giving 50% or better test coverage.
+* Include unit test results as part of check-in process
+
+In practice (and with the help of App3Dev solution as a startpoint) unit tests can begin at the same time as your development begins, and won't be left behind by the development itself, or future changes in direction by development tool support.
+
+
+
+
+
