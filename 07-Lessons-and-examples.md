@@ -8,6 +8,8 @@ The rest of this Wiki describes how (and where) this example code demonstrates a
 
 These points make up my own selection of the most important factors that affect programming in modern C++. My personal response to each (as given in the code) is not the last word. There is no simple right or wrong way to program in C++. 
 
+_TODO: C++ Core guidance can be phased-in by using static analysers in advisory way, and adjusting code (and coding style) appropriately over time._
+
 ## Top Quality Factors (from my personal experience)
 * Dealing with cross-cutting issues
 * Structure and Modularity Guidance
@@ -20,4 +22,4 @@ These points make up my own selection of the most important factors that affect 
 * Use RAII pattern/paradigm to ensure clean up on all return paths
 * Favour smart pointers and avoid raw pointers
 * Understand and favour STL containers and algorithms _to unlock the full power of the language_
-
+* _TODO: Adopt C++ Core guidance_
