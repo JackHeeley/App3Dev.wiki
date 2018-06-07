@@ -4,7 +4,7 @@ I found modern C++ impossible to learn on the job. There are far too many differ
 
 I hope this project eases _your_ path and helps you start writing modern C++ more quickly than I did. It provides _**worked examples**_ of the main instructions and guidance that we, _practitioners of the art_, are advised to follow.
 
-The rest of this Wiki describes how (and where) this example code demonstrates a response to a particular specific element of instruction or guidance. These comre from a set of quality factors that I have personally chosen to emphasise, but mostly from advice given in the reference material identified on [page 1](https://github.com/JackHeeley/App3Dev/wiki ).
+The rest of this Wiki describes how (and where) this example code demonstrates a response to a particular specific element of instruction or guidance. These come from a set of quality factors that I have personally chosen to emphasise, but mostly from advice given in the reference material identified on [page 1](https://github.com/JackHeeley/App3Dev/wiki ).
 
 These points make up my own selection of the most important factors that affect programming in modern C++. My personal response to each (as given in the code) is not the last word. There is no simple right or wrong way to program in C++. 
 
