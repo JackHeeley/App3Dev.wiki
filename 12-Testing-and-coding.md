@@ -37,5 +37,5 @@ In practice (and with the help of App3Dev solution as a startpoint) unit tests c
 ## Limitations
 
 * Any unit test framework can become obsolete during project lifecycles
-* Alternatives to Microsoft's unit test framework live or die by offering feature _advantages_ (which I have chosen to ignore)
-* Test coverage in App3Dev is only _typical_ of what can easily be achieved, and is not an indication of a _satisfactory level of testing_.
+* Alternatives to Microsoft's unit test framework live or die by offering feature _advantages_ (Fair or not, I have chosen to disregard these as being _marginal_)
+* Test coverage in App3Dev is only _typical_ of what can **_easily_** be achieved, and is not an indication of a _satisfactory level of testing_.
