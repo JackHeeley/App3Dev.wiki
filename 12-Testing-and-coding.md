@@ -6,7 +6,7 @@ Microsoft tooling offers unit test frameworks that integrate well with their dev
 
 Only a few years ago, Visual Studio Developers, were indeed let down badly, and ended up with a legacy of unportable test code that we could only throw away, but I hope this experience has readied the Microsoft unit test framework for the future, and is now something less likely to repeat in the near future.
 
-## Challenges and responses
+## Test and Code Challenges
 
 The challenges we face are:
 
@@ -14,15 +14,20 @@ The challenges we face are:
 * Select a unit testing framework that will stand the test of time
 * Accommodate your answer to cross-cutting issues in unit tests
 
+## Test and Code Response
+
 I suggest, and App3Dev demonstrates (with successes and limitations that you can evaluate for yourself) the following response: 
 
 * Adopt Microsoft's unit testing framework, supplimented by _utf8_assert.hpp_
 * Write and maintain unit tests to prove new code, _inclusive within the code development budget_, giving 50% or better test coverage.
 * Include unit test results as part of check-in process
 
+## Value
+
 In practice (and with the help of App3Dev solution as a startpoint) unit tests can begin at the same time as your development begins, and won't be left behind by the development itself, or future changes in direction by development tool support.
 
-
-
-
+* Standard test framework and a simple treatment of cross-cutting issues leads to minimum delay in unit test setup at start of projects.
+* Writing unit tests on-the-go, means that a test deficit (or _technical debt_) doesn't accumulate.
+* Repeated application of tests leads to good regression testing of code 
+* Prolongued use of tests leads to refinement and improvement of deliverable code, test code and test coverage over time
 
