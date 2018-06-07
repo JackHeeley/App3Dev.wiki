@@ -11,7 +11,7 @@ These points make up my own selection of the most important factors that affect 
 _TODO: C++ Core guidance can be phased-in by using static analysers in advisory way, and adjusting code (and coding style) appropriately over time._
 
 ## Top Quality Factors (from my personal experience)
-* Dealing with cross-cutting issues
+* Deal with cross-cutting issues
 * Structure and Modularity Guidance
 * Commenting and Naming Guidance
 * Portability and Reusability Guidance
