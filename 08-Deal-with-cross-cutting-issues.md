@@ -1,4 +1,4 @@
-# Dealing with cross-cutting issues
+# Deal with cross-cutting issues
 ## Use UTF-8 everywhere
 The dominant cross-cutting factor is the selection of character-encoding. This factor has emerged over time because a range of options have been deployed, and improved upon, with no 'winner' or consensus between vendors or products ever arising. This leaves developers _spoiled for choice_, and stuck with it.
 
