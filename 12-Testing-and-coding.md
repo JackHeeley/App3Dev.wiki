@@ -2,11 +2,11 @@
 
 A number of examples and suggestiond about coding practice are given elsewhere in this guidance. Here we want to emphasise the unity of coding and testing effort. Testing and coding are _a single integrated process_. There is no boundary. 
 
-This concept is known as [test driven development](https://en.wikipedia.org/wiki/Test-driven_development). To exploit this concept, you need to embrace the idea of starting unit testing almost _before_ you write a line of code. For this you need unit testing support and a test framework that delivers the test capability you expect (and can immediately use) without _testing_ becoming yet another obstacle to getting started. 
+This concept is known as [test driven development](https://en.wikipedia.org/wiki/Test-driven_development). To exploit this concept, you need to embrace the idea of starting unit testing almost _before_ you write a line of code. For this you need unit testing support and a test framework that delivers the test capability you expect (and is immediately available to use) so that _testing_ doesn't end up being just _one more thing in the way of getting the job started_. 
 
-Microsoft tooling offers unit test frameworks that integrate well with their development tooling, and are aligned with future planning for development tooling. Unless one of the many plug-in alternatives is light years ahead in features or capabilities, then its a no brainer to align with the test framework solution that will still be here in ten years. Sadly the other vendor test facilities can only claim slight advantages that come at the price of adopting a unique test _dialect_ (vendor lock) in test code. App3Dev shows this test capability in action.
+Microsoft tooling offers unit test frameworks that integrate well with their development tooling, and are aligned with future planning for development tooling. Unless one of the many plug-in alternatives is light-years ahead in features or capabilities, then its a no brainer to align with the test framework solution that will still be here in ten years. Other vendor test facilities I've seen can only claim slight advantages, and these come at the price of adopting a unique test _dialect_ (vendor lock) in test code. App3Dev shows the microsoft unit test capability I have selected in action.
 
-Only a few years ago, Visual Studio Developers, were indeed let down badly, and ended up with a legacy of unportable test code that we could only throw away. I hope _and expect_ that this experience has readied the Microsoft unit test framework for the future, and is now something less likely to repeat soon.
+Only a few years ago, Visual Studio Developers, were indeed let down badly, and ended up with a legacy of unportable test code that could not be automatically upgraded. I hope _and expect_ that this experience has readied the Microsoft unit test framework for the future, and that this situation is unlikely to repeat.
 
 ## Test and Code Challenges
 
