@@ -2,7 +2,7 @@
 
 This code is an exercise in orientating with modern c++. It is _an example_ of an experienced C/C++ programmer doing his best to follow 'best practice' as it is currently published. 
 
-By 'modern c++ I really mean C++14/17 here, and by 'best pactice' I mean that I have consulted the following sources as guidance:
+By 'modern c++' I really mean C++14/17 here, and by 'best pactice' I mean that I have consulted the following sources as guidance:
 
 * Visual C++ in Visual Studio 2015/17, Microsoft online help 
 * Effective Modern C++, Scott Meyers
