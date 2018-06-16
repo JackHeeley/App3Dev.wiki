@@ -9,13 +9,13 @@ By 'modern c++ I really mean C++14/17 here, and by 'best pactice' I mean that I 
 * Effective STL, Scott Meyers
 * C++core guidelines, Bjarne Stroustrup, Herb Sutter
 
-I make no great claims about this code. My hope is that clear readable browsable self-contained and complete examples of current advice (paradigms and idioms) are helpful, and that the explanations in this wiki will save you time, if like myself, you find that you are a bit behind recent developments in C++. 
+I make no great claims about this code. My hope is that clear readable browsable self-contained and complete examples of current advice (paradigms and idioms) are helpful. The code and explanations in this wiki can save you time getting up to speed, if like myself, you find that you are a bit behind recent developments in C++. 
 
-But even if you aren't, this solution brings together all the elements you need to get a quick start on a C++ asssignment using Visual Studio 2017. 
+Whatever you beackground, this solution brings together all the elements you need to get a quick start on a pofessional C++ asssignment using Visual Studio 2017.
 
-To expliot this work, you'll need to know what you are getting (or missing) and at least accept the options and choices I've made. The notes in this wiki, and other explanation in comments and refereces, supply details of these choices, and provide design rationale and observations that you might otherwise miss.
+To expliot this work, you'll need to know what you are getting (or missing) and at least accept the options and choices I've made. The notes in this wiki, and other explanation in comments and references, supply details of these choices, and provide design rationale and observations that you might otherwise miss.
 
-I do my best to adopt the guidance from the source material I read, but it is recent work, and and hasn't had the benefit of peer review. You can assess what you see here, and draw your own conclusions.
+I do my best to adopt the guidance from the source material I read, but App3Dev is recent work, and and hasn't had the benefit of peer review. You can assess what you see here, and draw your own conclusions.
 
 ## Acknowledgments
 
