@@ -10,9 +10,7 @@ The rest of this Wiki describes how (and where) this example code demonstrates a
 
 These points make up my own selection of the most important factors that affect programming in modern C++. My personal response to each (as given in the code) is not the last word. There is no simple right or wrong way to program in C++. 
 
-C++ Core guidance has been introduced by using static analysers in advisory way, and adjusting code (and coding style) over time. 
-
-_TODO: constructors are declared **noexcept**, but in a few cases this promise is not (and can't be) fully honored within the design constraints. My code doesn't throw explicitly, but initialization list object constructors use methods that can throw in rare situations e.g. resource exhasution. The **noexcept** keyword should be removed from these places._
+C++ Core guidance has been introduced by using static analysers (ruleset Microsoft All Rules) in advisory way, and adjusting code (and coding style) over time. Some warnings have been explicitly supressed with pragmas. These have been assessed and accepted (by me).
 
 ## Top Quality Factors (from my personal experience)
 * Deal with cross-cutting issues
