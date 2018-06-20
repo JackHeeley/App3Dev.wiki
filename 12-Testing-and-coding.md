@@ -1,6 +1,6 @@
 # 12 Testing and coding guidance
 
-A number of examples and suggestiond about coding practice are given elsewhere in this guidance. Here we want to emphasise the unity of coding and testing effort. Testing and coding are _a single integrated process_. There is no boundary. 
+A number of examples and suggestions about coding practice are given elsewhere in this guidance. Here we want to emphasise the unity of coding and testing effort. Testing and coding are _a single integrated process_. There is no boundary. 
 
 This concept is known as [test driven development](https://en.wikipedia.org/wiki/Test-driven_development). To exploit this concept, you need to embrace the idea of starting unit testing almost _before_ you write a line of code. For this you need unit testing support and a test framework that delivers the test capability you expect (and is immediately available to use) so that _testing_ doesn't end up being just _one more thing in the way of getting the job started_. 
 
