@@ -19,4 +19,4 @@ I do my best to adopt the guidance from the source material I read, but App3Dev 
 
 ## Acknowledgments
 
-I wish to prominently acknowledge two pieces of template code as not my original work. One is _**spimple.hpp**_ (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This took my own efforts to code the PIMPL idiom to another level. The other is _**mmf_vector.hpp**_ which provides a custom allocator. This is strongly modelled on _"myalloc.hpp"_ from _The C++ Standard Library - A Tutorial and Reference by Nicolai M. Josuttis 1999._
+I wish to prominently acknowledge _**spimple.hpp**_ which I have included here (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This took my own efforts to code the PIMPL idiom to another level. 
