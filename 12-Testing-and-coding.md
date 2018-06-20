@@ -32,7 +32,7 @@ In practice (and with the help of App3Dev solution as a startpoint) unit tests c
 * Standard test framework and a simple treatment of cross-cutting issues leads to minimum delay in unit test setup at start of projects.
 * Writing unit tests on-the-go, means that a test deficit (or _technical debt_) doesn't accumulate.
 * Repeated application of tests leads to good regression testing of code 
-* Prolongued use of tests leads to refinement and improvement of deliverable code, test code and test coverage over time
+* Prolonged use of tests leads to refinement and improvement of deliverable code, test code and test coverage over time
 
 ## Limitations
 
