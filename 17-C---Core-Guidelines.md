@@ -4,7 +4,7 @@ Details of where, how and points of special interest are supplied here.
 
 Enabling code analysis at build and choosing Microsoft All Rules has been applied for all projects and all configurations in this solution. This applies all of the C++ Core Guidelines checks for all code.
 
-As a result of this the code has been reworked to apply the guidance wherever that is possible and apprpriate. 
+As a result of the steps above, the code has been reworked to apply the guidance wherever that is possible and appropriate. 
 
 What remains _in the form of #pragma warning( disable : xxxxx )_ can be searched for and will be found to be enlightening.
 
