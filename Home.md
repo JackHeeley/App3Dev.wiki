@@ -19,7 +19,7 @@ Whatever you background, this solution brings together all the elements you need
 ## Goal of this work
 This is a training aid. What you get out of it corresponds to what you put in by way of study and assessing what you see.
  
-The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support teamwork. This is a practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++ to date. It is leading up to a **dos and don'ts** conclusion. This will be a starting point that (a team or organization) can develop into it's very own peer-review checklist. This is the ultimate goal of this work **but is not yet realized at this point**. Until then you will have to make do, and extrapolate.
+The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++ to date. It is leading up to a **dos and don'ts** conclusion. This will be a starting point that (a team or organization) can develop into it's very own peer-review checklist. This is the ultimate goal of this work **but is not yet realized at this point**. Until then you will have to make do, and extrapolate.
 
 Be aware that you should _not_ expect to see examples of _every_ new feature of the C++ language here, or indeed the visual studio tooling. For that, consult the literature!
 
