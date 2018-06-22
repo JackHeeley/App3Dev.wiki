@@ -4,7 +4,7 @@ App3Dev is the successor to App2Dev, _obviously!_ I developed App2Dev in stages 
 
 App2Dev therefore was for me a reasonably sized, familiar and reliable subject for a challenging modernisation exercise.
 
-## App3Dev is an example of using c++14/17 in a real world scenario.
+## App3Dev is an example of using modern c++ in a real world scenario.
 
 What App3Dev does is really _secondary_ to why it has been written. But to follow the arguments in this wiki you should know what it does and how this is achieved.
 
