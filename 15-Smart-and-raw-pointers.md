@@ -1,3 +1,22 @@
 # Favour smart pointers and avoid raw pointers
 
-Details of where, how and points of special interest _to be supplied_ here
+Details of where, and how smart pointers are used (and raw pointers avoided) and other points of special interest are supplied here.
+
+## Smart pointers 
+
+Refer to _device_discoverer.hpp_ This is an spimpl class and (as with the other spimpl classes provided) it uses a smart std::unique_ptr<T> as a safe alternative avoiding raw pointers to bridge to the internal impl class.
+
+_device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe copy of a unique_ptr to a container type (std::map) and thereby transfer ownership of the map during default copy and move operations.
+
+Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit type conversion taking place. 
+
+In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions.
+
+## Raw pointers
+
+Look now at the internal impl classes in any of the spimpl objects. These rely heavily on legacy API's _often actually 'C' code_. For example _device_discoverer_ uses the windows setupAPI interface to interrogate the windows system's internal database of active devices. 
+
+In these circumstances (enclosed and localized in a pimpl) the continued use of raw pointers is safe enough, a logical choice, and quite possibly the only option available. 
+
+
+
