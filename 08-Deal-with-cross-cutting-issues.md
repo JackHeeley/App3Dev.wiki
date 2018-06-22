@@ -20,12 +20,12 @@ This decouples the implementation from the client code, and is a big help for so
 
 ## Avoid naked operating system calls
 
-My usual aim is that _client code_ should be (ideally perfect) pure ANSI C++14 or 17, so that business logic _source code_ is **platform neutral** and ready to be exploited outside the domain for which it was originally written and hosted. Nine out of ten cases won't be ported anyway, so unless you know something in advance, why get hung up?
+My usual ambition is that _client code_ should be pure ISO C++ 14 or 17, so that business logic _source code_ is **platform neutral** and ready to be exploited outside the domain for which it was originally written and hosted. Nine out of ten cases won't be ported anyway, so unless you know something in advance, why get hung up?
 
 **Platform neutral** source is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A lower training cost, low initial cost, low (but not zero) porting cost, and some duplicated testing and maintenance _if_ code is ported, is just a prudent form of _practical economy_.
 
 The proportion of project code that can be classified as 'client code' of course varies considerably depending on objectives set. In App3Dev the client code is tiny, just main.cpp, and you could be forgiven for missing the _discipline_ I'm advocating here. That's especially true since there are two TODO comments in main, where I haven't followed my own advice. For emphasis, that advice is:
 
-**Client code should not make direct calls to operating system specific functions. Instead encapsulate these in an object or objects that expose a _pure ansi C++ / UTF-8 everywhere_ interface.**
+**Client code should not make direct calls to operating system specific functions, _or include system specific headers_. Instead encapsulate these in an object or objects that expose a _pure ISO C++ 14 or 17 / UTF-8 everywhere_ interface.**
 
-_N.B. Visual studio has compiler setting that can check and enforce pure ansi c++ for parts of your solution. I haven't used these settings in this sample._
+_N.B. Visual studio has compiler setting that can check and enforce pure ISO C++ for parts of your solution. I haven't used these settings in this sample, because the design is not ready in minor ways._
