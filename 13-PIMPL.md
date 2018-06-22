@@ -32,7 +32,7 @@ This is encapsulation via a private smart pointer to an internal class. Refer to
 
 2. Notice that rule-of-five and rule-of-zero apply to the encapsulated internal impl class, but when rule-of-five applies it doesn't spill over into more boiler plate code being needed in the exposed bridging class. This might not be what you initially expect.
 
-3. Notice that inheritance relationships are interesting! The relationship is not expressed at all between exposed bridging pimpl classes, which are all individually self-contained. However the derived impl class inherits from the exposed bridging pimpl class of its parent. How else? The parent impl is fully enclosed encapsulated.
+3. Notice that inheritance relationships are interesting! The relationship is not expressed at all between exposed bridging pimpl classes, which are all individually self-contained. However the derived impl class inherits from the exposed bridging pimpl class of its parent. How else? The parent impl is fully enclosed encapsulated. Look at _cd_rom_device_ and _device_ for an example of this.
 
 
 
