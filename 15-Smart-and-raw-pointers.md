@@ -6,7 +6,7 @@ Details of where, and how smart pointers are used (and raw pointers avoided) and
 
 Refer to _device_discoverer.hpp_ This is an spimpl class and (as with the other spimpl classes provided) it uses a smart std::unique_ptr<T> as a safe alternative avoiding raw pointers to bridge to the internal impl class.
 
-_device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe copy of a unique_ptr to a container type (std::map) and thereby transfer ownership of the map during default copy and move operations.
+_device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe copy of a unique_ptr to a container type (std::map) and thereby to transfer ownership of the map during default copy and move operations.
 
 Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit type conversion taking place. 
 
