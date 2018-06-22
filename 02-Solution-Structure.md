@@ -27,7 +27,7 @@ All code targets Windows 7 through Windows 10, and builds for both 32- and 64-bi
    * should be implemented in a platform independent way
    * should not need expertise in multiple technical domains
 
-A common goal of development is to have easily portable business logic, and a business logic domain that can be understood and maintained without the need to first acquire platform implementation expertise. In this sample _business logic_ is exemplified by main.cpp. This code aspires towards exclusively using pure ansi c++17 with STL/gsl. It is supported by reusable functional libraries providing a standardized way to perform logging, structured exception handling, and unit testing, all following the _utf8 everywhere_ paradigm.
+A common goal of development is to have easily portable business logic, and a business logic domain that can be understood and maintained without the need to first acquire platform implementation expertise. In this sample _business logic_ is exemplified by main.cpp. This code aspires towards exclusively using pure ansi c++17 with STL/gsl. It is supported by a reusable functional library providing a standardized way to perform logging, structured exception handling, and unit testing, all following the _utf8 everywhere_ paradigm. Additionally it uses another functional library offering kernel mode device access, and a memory mapped file concept.
 
 ## Support Logic
 ### design constraints
