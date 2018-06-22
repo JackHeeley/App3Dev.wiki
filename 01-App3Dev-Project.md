@@ -14,7 +14,7 @@ The application makes copy of any optical disk media found in the system's first
 
 App3Dev does this using raw reads directly from the windows cdfs kernel device. This is just to demonstrate layering and encapsulation in device access, which is where app2dev started out. You should note that this design approach ignores the filesystem and system components layered above the raw device, and that this is a design mistake in most situations. However for the purpose of demonstrating how to organize and present device features to user-side code, it does quite well, as the kernel driver is standard, and an internal or attached cd/dvd drive is available on most development systems.
 
-To emphasise again, the _functional objective_ here is not the point of sharing this work. The project, test framework and support dll, are widely reusable, and more generally the work shows some fully worked responses to key items of guidance given in current c++14/17 literature.
+To emphasise again, the _functional objective_ here is not the point of sharing this work. The project, test framework and support dll, are widely reusable, and more generally the work shows some fully worked responses to key items of guidance given in current modern c++ literature.
 
 ### App3Dev includes dll components and unit tests.
 
