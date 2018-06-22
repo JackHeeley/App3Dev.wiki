@@ -1,3 +1,23 @@
 # Use RAII pattern/paradigm to ensure clean up on all return paths
 
-Details of where, how and points of special interest _to be supplied_ here
+Details of where, how and points of special interest relating to [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) are supplied here.
+
+RAII has a strange power to confound all explanation, until you 'get it'. After that point you wonder why. I found because its such a trivial concept I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key. 
+
+But essentially RAII really only means that objects should own and manage their resources in line with their lifetime. Duuh. I'd add one more rule of guidance to class design so that we have:
+
+   * Allocate resources in constructors
+   * Favour stateless class objects, or at least _always available_ methods
+   * Deallocate resources in destructors
+
+What's cool is that as consequence of this objects going out of scope _either at end of execution block or by exception throwing_ will clean themselves up without any need for additional code to manually track and hard code a defence.
+
+You will find this guidance applied universally in App3Dev. However pay attention to the internal helper class _TrayDoorLock_ in _main.cpp_. Somehow (for me at least) restoring a system device mechanical state on all return paths helped me get over the confusion and doubt I had about RAII. _If only it were true_!
+
+### Notes
+
+RAII is limited by needing an active program thread to unwind destructors. When a process is signalled to stop, its threads are abandoned and give up their resources in a rather more abrupt fashion. This means that RAII can't always be relied upon to restore system state. In this case the need to unlock the cdrom tray door, recover the cd, continue full service on this PC, is critical. An RAII approach simplifies unlock, but fails to address all paths. A SIGINT handler is also needed here. I've left this issue open as an exercise. Let it also be a warning about RAII limitations. It isnt mean't to manage system state, the concept is _exclusively_ about resource allocation.
+
+
+
+
