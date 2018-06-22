@@ -10,7 +10,7 @@ _device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe co
 
 Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit type conversion taking place. 
 
-In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions.
+In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions. Moreover, in the code in general, the only raw pointers to be found are _const char*_ to zero terminated strings, as returned by functions such as std::exception.what(), or as required by utf8::assert::IsTrue(), IsFalse()... parameters _although with the latter cases, string literals are more common_.
 
 ## Raw pointers
 
