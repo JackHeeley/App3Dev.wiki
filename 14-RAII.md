@@ -2,7 +2,7 @@
 
 Details of where, how and points of special interest relating to [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) are supplied here.
 
-RAII has a strange power to confound all explanation, until you 'get it'. After that point you wonder why. I found because its such a trivial concept I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key. 
+RAII has a strange power to confound all explanation, until you 'get it'. After that point you wonder why. I found because its such a trivial concept I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key to a deeper truth. 
 
 But essentially RAII really only means that objects should own and manage their resources in line with their lifetime. Duuh. I'd add one more rule of guidance to class design so that we have:
 
