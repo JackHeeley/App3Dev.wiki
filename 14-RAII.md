@@ -1,3 +1,3 @@
 # RAII
 
-Details of where, how and points of special interest to be supplied here
+Details of where, how and points of special interest _to be supplied_ here
