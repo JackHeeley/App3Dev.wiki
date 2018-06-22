@@ -1,3 +1,23 @@
 # Adopt C++ Core Guidelines
 
-Details of where, how and points of special interest _to be supplied_ here
+Details of where, how and points of special interest are supplied here. 
+
+Enabling code analysis at build and choosing Microsoft All Rules has been applied for all projects and all configurations in this solution. This applies all of the C++ Core Guidelines checks for all code.
+
+As a result of this the code has been reworked to apply the guidance wherever that is possible and apprpriate. 
+
+What remains _in the form of #pragma warning( disable : xxxxx )_ can be searched for and will be found to be enlightening.
+
+Refer to _stdafx.h_ in deliverable projects. Here it can be seen that _gsl.h_ implements safe features using language features that we are warned against using ourselves. Fair enough. I have disabled the warnings that this header would otherwise raise.
+
+Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_ and the response is the same.
+
+All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
+
+Refer for example to _cd_rom_device.cpp_ while constructor body is noexcept, initialization list invokes object constructors which can throw in very rare situations. The warning that constructors should be declared noexcept has been disabled rather than make a false promise or generate unwabted noise during builds.
+
+In other cases (destructors) noexcept qualifier has been added and an exceptions from called functions caught and dismissed. This treatment isnt wnough to supress a false positive, and again a warning is disabled to avoid noise.
+
+
+
+ 
