@@ -13,5 +13,5 @@ _device_discoverer_  is parameterized by supplying an INTERFACE_CLASS_GUID and m
 
 Note the (currently unused) presence of _utf8::convert::from_guid_ method in utf8_convert.cpp. This is preparation for replacing this Windows specific GUID parameter with a std::string. That is necessary but insufficient step towards the ambition to use ISO++17 compiler option to build SampleProgram.
 
-_device_ at App3Dev offers only synchronous device access (asynchronous device i/o has been dropped since App2Dev days). This is because C++14/17 _standard futures_ offer an easier way to build asynchronous behaviour.
+_device_, as implemented by App3Dev, offers only synchronous device access (asynchronous device i/o has been dropped since App2Dev days). This is because modern C++ _standard futures_ offer an easier way to build asynchronous behaviour.
 
