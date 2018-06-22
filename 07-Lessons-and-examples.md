@@ -26,4 +26,4 @@ C++ Core guidance has been introduced by using static analysers (ruleset Microso
 * Use RAII pattern/paradigm to ensure clean up on all return paths
 * Favour smart pointers and avoid raw pointers
 * Understand and favour STL containers and algorithms _to unlock the full power of the language_
-* Adopt C++ Core guidance
+* Adopt C++ Core Guidelines
