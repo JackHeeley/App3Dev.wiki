@@ -25,7 +25,7 @@ If you inspect the .hpp files for these objects you will find
 
    `spimpl::impl_ptr<impl> impl_;`
 
-This is encapsulation via a private smart pointer to an internal class. Refer to [spimpl](http://oliora.github.io)
+This is encapsulation via a private smart pointer to an internal class. Refer to [the author's blog](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) for a definitive description. This should make the code and concept more accessible. 
 
 
 
