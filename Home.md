@@ -1,22 +1,28 @@
 # Welcome to the App3Dev wiki!
 
-This code is an exercise in orientating with modern c++. It is _an example_ of an experienced C/C++ programmer doing his best to follow 'best practice' as it is currently published. 
+### This code is a quality reference for writing modern c++.
+In stating this I use the word _quality_ in the sense that the material presented here conforms _to an acceptable degree for training purposes_ with published best practice.  
 
-By 'modern c++' I really mean C++14/17 here, and by 'best pactice' I mean that I have consulted the following sources as guidance:
+By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where they have been improved upon, and uses some C++17 constructs. By _'best pactice'_ I mean that I have carefully consulted the following sources for guidance, and have relied on my own experience to assess and apply it:
 
-* Visual C++ in Visual Studio 2015/17, Microsoft online help 
+* Visual C++ in Visual Studio 2017, Microsoft online help 
 * Effective Modern C++, Scott Meyers
 * Effective STL, Scott Meyers
 * C++core guidelines, Bjarne Stroustrup, Herb Sutter
 
-I make no great claims about this code. My hope is that clear readable browsable self-contained and complete examples of current advice (paradigms and idioms) are helpful. The code and explanations in this wiki can save you time getting up to speed, if like myself, you find that you are a bit behind recent developments in C++. 
+I make no further claims about the code. My hope is that clear, browsable self-contained and complete examples of current advice (paradigms and idioms) are more helpful in this form, than as fragmented uncompiled extracts in books, or examples embedded in more complex scenarios. The App3Dev code, and explanations in this wiki can save you time getting up to speed if you find that you are a bit behind the recent developments in C++.
 
-Whatever you beackground, this solution brings together all the elements you need to get a quick start on a pofessional C++ asssignment using Visual Studio 2017.
+The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues and the reasons are my subjective choices, and arise from career long experience of typical difficulties encountered in real projects.
 
-To expliot this work, you'll need to know what you are getting (or missing) and at least accept the options and choices I've made. The notes in this wiki, and other explanation in comments and references, supply details of these choices, and provide design rationale and observations that you might otherwise miss.
+Whatever you background, this solution brings together all the elements you need to get a quick start on a professional C++ assignment using Visual Studio 2017.
 
-I do my best to adopt the guidance from the source material I read, but App3Dev is recent work, and and hasn't had the benefit of peer review. You can assess what you see here, and draw your own conclusions.
+## Goal of this work
+This is a training aid. What you get out of it corresponds to what you put in by way of study and assessing what you see.
+ 
+The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support teamwork. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++ to date. It is leading up to a **dos and don'ts** conclusion. This will be a starting point that (a team or organization) can develop into it's very own peer-review checklist. This is the ultimate goal of this work **but is not yet realized at this point**. Until then you will have to extrapolate.
+
+Be aware that you should _not_ expect to see examples of _every_ new feature of the C++ language here, or indeed the visual studio tooling. For that, consult the literature!
 
 ## Acknowledgments
 
-I wish to prominently acknowledge _**spimple.hpp**_ which I have included here (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This took my own efforts to code the PIMPL idiom to another level. 
+I wish to prominently acknowledge _**spimple.hpp**_ which I have included here (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This is distributed under GPL 1.0 and took my own efforts to code the PIMPL idiom to another level. 
