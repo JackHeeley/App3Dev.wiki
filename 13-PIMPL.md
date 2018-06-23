@@ -30,7 +30,7 @@ This is encapsulation via a private unique pointer to an internal class. Refer t
 ### Notes
 1. Some C++ Core Guidelines warnings are reported against the _spimpl.hpp_ header (in some situations). It appears to me that std::forward is unable to track _noexcept_ qualifiers, and that this unavoidably leads to false (or true) positives. I've given this point _some_ attention, but can't claim to have found any rigorously correct treatment. Offending warnings have been disabled in the interest of reporting clean builds with my own code base. _All such instances of disabling warnings should always be peer reviewed and assessed with a consensus view._
 
-2. Notice that rule-of-five and rule-of-zero apply to the encapsulated internal impl class, but when rule-of-five applies it doesn't spill over into more boiler plate code being needed in the exposed bridging class. This might not be what you initially expect.
+2. Notice that rule-of-five and rule-of-zero apply to the encapsulated internal impl class, but when rule-of-five applies it doesn't spill over into more boiler plate code being needed in the exposed bridging class. This might not be what you initially expect. Dont be tempted to provide unnecessary code.
 
 3. Notice that inheritance relationships are interesting! The relationship is not expressed at all between exposed bridging pimpl classes, which are all individually self-contained. However the derived impl class inherits from the exposed bridging pimpl class of its parent. How else? The parent impl is fully enclosed encapsulated. Look at _cd_rom_device_ and _device_ for an example of this.
 
