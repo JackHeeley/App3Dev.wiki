@@ -10,7 +10,7 @@ _device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe co
 
 Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit typesafe conversion and length checking taking place. 
 
-In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions. Moreover, in the code in general, the only raw pointers to be found are _const char*_ to zero terminated strings, as returned by functions such as std::exception.what(), or as required by utf8::assert::IsTrue(), IsFalse()... parameters _although with the latter cases, string literals are more common_.
+In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions. Moreover, _with just one exception_, the only raw pointers to be found outside pimpl classes are _const char*_ to zero terminated strings, as returned by functions such as std::exception.what(), or as required by utf8::assert::IsTrue(), IsFalse()... parameters _although with the latter cases, string literals are more common_.
 
 ## Raw pointers
 
@@ -18,5 +18,6 @@ Look now at the internal impl classes in any of the spimpl objects. These rely h
 
 In these circumstances (enclosed and localized in a pimpl) the continued use of raw pointers is safe enough, a logical choice, and quite possibly the only option available. 
 
+The exception mentioned in the last paragraph of the smart pointer description is the _device_ class (function parameter frames). _Device_ has no modern c++ clients (except for its own unit test). In fact the only client for _device_ is the **private impl** of _cd_rom_device_ which derives from _device_ using inheritance. This client code uses legacy API's, so legacy style is more natural choice for the _device_ API. In _device_ reuse situations, a similar argument would still apply. Because the only reason for _device_ to expose modern c++ parameter frames is general _guidance_, it makes sense to consider context, and relax this rule here.
 
 
