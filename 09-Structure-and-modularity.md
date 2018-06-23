@@ -46,6 +46,7 @@ The App3Dev example exhibits the following structure and modularity strengths
 There are also accceptable weaknesses
 1. The sources _do_ include a small number (<5) internal classes
 2. There is some unresovled doubt and ambiguity as to where cd_rom_device should best reside.
+3. a header _utf8_assert.hpp_ is replicated, instead of being located appropriately.
 
 Of course it isn't this end destination that matters, but rather the _**continual iterative process of analysis and design**_ that has lead to this outcome that I want to encourage by example here. On this basis I submit that the _**decomposition depth**_ of App3Dev is a strong indicator that _at least some_ analysis and design effort has been applied and claim that this is _well spent time_ yielding benefits for code structure and accessibility. Judge these benefits from the results, and assess these suggestions for yourself.
 
