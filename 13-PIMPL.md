@@ -25,7 +25,7 @@ If you inspect the .hpp files for these objects you will find
 
    `spimpl::impl_ptr<impl> impl_;`
 
-This is encapsulation via a private smart pointer to an internal class. Refer to [the spimpl author's own blog](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) for a definitive description. This should make the code and concept more readily accessible. Thereafter, the half dozen examples I provide here show both [rule-of-five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming)) and rule-of-zero classes being given the spimpl treatment.
+This is encapsulation via a private unique pointer to an internal class. Refer to [the spimpl author's own blog](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) for a definitive description. This should make the code and concept more readily accessible. Thereafter, the half dozen examples I provide here show both [rule-of-five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming)) and rule-of-zero classes being given the spimpl treatment.
 
 ### Notes
 1. Some C++ Core Guidelines warnings are reported against the _spimpl.hpp_ header (in some situations). It appears to me that std::forward is unable to track _noexcept_ qualifiers, and that this unavoidably leads to false (or true) positives. I've given this point _some_ attention, but can't claim to have found any rigorously correct treatment. Offending warnings have been disabled in the interest of reporting clean builds with my own code base. _All such instances of disabling warnings should always be peer reviewed and assessed with a consensus view._
