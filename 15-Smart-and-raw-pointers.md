@@ -8,7 +8,7 @@ Refer to _device_discoverer.hpp_ This is an spimpl class and (as with the other 
 
 _device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe copy of a unique_ptr to a container type (std::map) and thereby to transfer ownership of the map during default copy and move operations.
 
-Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit type conversion and length checking taking place. 
+Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit typesafe conversion and length checking taking place. 
 
 In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions. Moreover, in the code in general, the only raw pointers to be found are _const char*_ to zero terminated strings, as returned by functions such as std::exception.what(), or as required by utf8::assert::IsTrue(), IsFalse()... parameters _although with the latter cases, string literals are more common_.
 
