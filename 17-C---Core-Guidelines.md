@@ -14,9 +14,9 @@ Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_
 
 All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
 
-Refer for example to _cd_rom_device.cpp_ while constructor body is noexcept, initialization list invokes object constructors which can throw in very rare situations. The warning that constructors should be declared noexcept has been disabled rather than make a false promise or generate unwabted noise during builds.
+Refer for example to _cd_rom_device.cpp_ while the constructor body could be _noexcept_, the initialization list invokes object constructors which can throw in very rare situations. The warning that constructors should be declared _noexcept_ has been disabled here, rather than make a false promise or generate unwanted noise during builds.
 
-In other cases (destructors) noexcept qualifier has been added and an exceptions from called functions caught and dismissed. This treatment isnt wnough to supress a false positive, and again a warning is disabled to avoid noise.
+In other cases (destructors) a _noexcept_ qualifier has been added, and exceptions from functions invoked by the destructor are caught and dismissed. This treatment isn't enough though to supress a (now) false positive, and again a warning is disabled to avoid noise.
 
 
 
