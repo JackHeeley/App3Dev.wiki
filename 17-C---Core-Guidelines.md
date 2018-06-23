@@ -8,7 +8,7 @@ As a result of the steps above, the code has been reworked to apply the guidance
 
 What remains _in the form of #pragma warning( disable : xxxxx )_ can be searched for and will be found to be enlightening.
 
-Refer to _stdafx.h_ in deliverable projects. Here it can be seen that _gsl.h_ implements safe features using language features that we are warned against using ourselves. Fair enough. I have disabled the warnings that this header would otherwise raise.
+Refer to _stdafx.h_ in deliverable or test projects. Here it can be seen that _gsl.h_ implements safe features using language features that we are warned against using ourselves. Fair enough. I have disabled the warnings that this header would otherwise raise.
 
 Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_ and the response is the same.
 
