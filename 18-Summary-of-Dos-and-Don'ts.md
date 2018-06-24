@@ -23,7 +23,7 @@
 21. Don't expect RAII techniques to restore system state (processes can be signalled to stop abruptly).
 22. Do develop unit tests in parallel with deliverable code.
 23. Do consider unit tests and deliverable code as _integral_ when planning and budgetting.
-24. Do extent unit tests to maintain and improve coverage.
+24. Do extend unit tests to maintain and improve coverage.
 25. Do regularly measure unit test coverage.
 26. Don't check-in code without an assessment procedure.
 27. Do include peer review as a check-in time requirement.
