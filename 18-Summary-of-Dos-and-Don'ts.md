@@ -49,6 +49,37 @@
 47. Do recognise difficulties in making name selection as a strong indicator of a weakness in design concept or decomposition.
 48. Don't use acronyms or short forms in names.
 49. Don't write functions that are much longer than the number of lines visible in the editing window. 
-50. Do write short file and class header comments reference links to design details.
-
-
+50. Do write short file and class header comments, and include reference links to design support material.
+51. Do indicate known limitations with //FIXME: and //TODO: comments
+52. Do use intellisense comments in headers to document public class interface.
+53. Do use intellisense comments in source files to document encapsulated functions and data.
+54. Do design and implement so that business logic can be rehosted at reasonable cost.
+55. Do design and implement so that support logic can be re-used on other projects.
+56. Don't get hung up on perfect portability if this isn't a recognized (budgetted) pre-requisite.
+57. Do start test driven development immediately.
+58. Don't extend feature content without adding unit tests to cover new features.
+59. Do monitor test coverage regularly, and set goals to continuously improve.
+60. Don't allow technical debt to accumulate.
+61. Do select a unit test framework that will remain viable for the anticipated life-cycle of the solution.
+62. Do accommodate your answer to cross-cutting issues in unit tests.
+63. Do use utf8-everywhere coding paradigm in unit tests.
+64. Do consider unit test support libraries, and building a mock-up framework to assist stateful unit testing.
+65. Do identify limit and isolate stateful behavior, and favour stateless design for classes.
+66. Do use PIMPL to localize legacy code styles and use of legacy and system API's.
+67. Do rigorously apply UTF-8 everywhere, STL GSL and ISO C++ in (.hpp) public interfaces for PIMPL classes.
+68. Do use precompiled headers and #pragma once.
+69. Do explicitly include the headers used by headers (.hpp) in the headers themselves.
+70. Do explicitly include the headers used by source (.cpp) in the source files themselves.
+71. Don't include platform headers in project headers (.hpp). Restrict platform header use to PIMPL .cpp files.
+72. Do peer review to confirm asppropriate rule-of-five and rule-of-zero design choices.
+73. Do apply C++ Core guidance using static analysers frequently, or at build time.
+74. Do use RAII as primary strategy for avoiding memory leaks.
+75. Don't rely on RAII techniques to restore system state. (consider also need for signal handlers). 
+76. Do exploit RAII by favouring structured exception handling and throwing std::exceptions when unmanaged errors arise.
+77. Do consider adding locus/context to exceptions (_see error::context_) to accelerate time to fix.
+78. Do favour smart pointers and spans, over use of raw pointers. 
+79. Do make good use of auto type derivation.
+80. Don't use explicit gsl::as_span on a vector when an automatic typecast is implicit.
+81. Do take time to study STL features and use patterns, with emphasis on containers and algorithms.
+82. Do take time to study and understand templates, so you can read and follow STL implementations.
+83. Do use precompiled header as a place to disable C++ Core false positives and unwanted warnings. 
