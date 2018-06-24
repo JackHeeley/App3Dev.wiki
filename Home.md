@@ -19,7 +19,7 @@ Whatever you background, this solution brings together all the elements you need
 ## Goal of this work
 This is a training aid. What you get out of it corresponds to what you put in by way of study and assessing what you see.
  
-The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++, to build predictable quality solutions. 
+The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork and re-use. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++, to build predictable quality solutions. 
 
 This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. 
 
