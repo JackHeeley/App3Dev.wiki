@@ -20,7 +20,7 @@ This decouples the implementation from the client code, and is a big help for so
 
 ## Avoid naked operating system calls
 
-My usual ambition is that _client code_ should be pure ISO C++ 14 or 17, so that business logic _source code_ is **platform neutral** and ready to be exploited outside the domain for which it was originally written and hosted. Nine out of ten cases won't be ported anyway, so unless you know something in advance, why get hung up?
+My default ambition is to write _client code_ in pure ISO C++ 14 or 17, so that business logic source code is _platform neutral_. This nakes it ready to be exploited outside the domain for which it was originally written, hosted and tested. This is a good deal less expensive than writing multi-platform code, but recognizes that re-use opportunities should not be discarded. Nine out of ten cases won't be ported anyway, so unless you know in advance, and target multiple platforms, this ambition is a reasonable one. Portability need not be attained in the fullest sense.
 
 **Platform neutral** source is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A lower training cost, low initial cost, low (but not zero) porting cost, and some duplicated testing and maintenance _if_ code is ported, is just a prudent form of _practical economy_.
 
