@@ -19,7 +19,17 @@ Whatever you background, this solution brings together all the elements you need
 ## Goal of this work
 This is a training aid. What you get out of it corresponds to what you put in by way of study and assessing what you see.
  
-The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++ to date. It is leading up to a **dos and don'ts** conclusion. This will be a starting point that (a team or organization) can develop into it's very own peer-review checklist. This is the ultimate goal of this work **but is not yet realized at this point**. Until then you will have to make do, and extrapolate.
+The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++, to build predictable quality solutions. 
+
+This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. 
+
+This final [page](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) can act as an **enabler**, so that a team or organization is able to discuss quality factors _effectively_ (in context, using this project code and wiki as a reference). 
+
+The frequent absence of an agreed, consistent and collective approach to C++ development in development teams is a leading cause of quality failure, and a genuine source of friction in some teams. I believe that the apparent congenital incapability or unwillingness of developers to agree on _anything_ is only part of the problem. We should recognize that human beings don't respond well to constraints being imposed, and that specific technical measures are bound to be contentious and difficult. 
+
+My hope is that _teams_ or _organizations_ or _technical quality managers_ will read and cherry-pick the [dos and don'ts](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) to arrive at a consensus view and define and adopt their own _quality checklist_ in this way. This rarely arises spontaneously as it is difficult, and is almost never fully formed at the outset of a project _when it is most valuable_. A enactable _quality checklist_ ought to be far more attainable with clear explanation of rationale (this wiki) and a reference project that gives examples to clarify meaning and demonstrate effect.
+
+Teams can apply their guidance by doing peer-reviews at frequent intervals, or as mandatory step in core development process (e.g. at check-in time). This will promote a sense of professionalism, collective interest, and team pride. That in itself will drive quality up, costs down, and lead to predictability benefits, by managing hidden levels of technical debt.
 
 Be aware that you should _not_ expect to see examples of _every_ new feature of the C++ language here, or indeed the visual studio tooling. For that, consult the literature!
 
