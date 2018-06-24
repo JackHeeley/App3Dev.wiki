@@ -1,6 +1,6 @@
 # Summary of Dos and Don'ts
 
- 1. Do familiarise yourself with this quality reference, (so that you fully understand these dos and don'ts).
+ 1. Do familiarise yourself with this quality reference, (so that you fully _understand_ these dos and don'ts).
  2. Do manage life-cycle costs by requiring teams to agree standards of code hygiene (such as these dos and don'ts).
  3. Do communicate general design constraints, and identify different constraints affecting different types of code.
  4. Do have a clearly specified set of target environments.
@@ -33,5 +33,22 @@
 31. Do take time to revise templates. To troubleshoot your code effectively it helps to read and understand STL.
 32. Don't rely on comment statements for code understanding, and don't over comment.
 33. Do use intellisense to comment public class functions parameters and return values in headers.
+34. Do use smart pointers and avoid raw pointers (except with legacy API's).
+35. Don't try to learn modern c++ on-the-job.
+36. Do take time to study modern c++ language, STL and GSL.
+37. Do take time to understand C++ Core guidelines, and use static analyzers to assess your code.
+38. Do read and assess UTF-8 manifesto, and follow utf-8 everywhere programming rules.
+39. Don't embed naked operating system calls into business logic.
+40. Do continously attend to analysis and design in agile projects
+41. Do regularly assess and manage structure and modularity.
+42. Don't choose a flat architecture, but do balanced decomposition, in some depth, to _less-than-five_ guidelines.
+43. Do watch for emerging trends in interface counts and complexity.
+44. Do establish early how language and tools (eg namespaces and libraries) will act as containers for architectural components.
+45. Don't forget that goal of encapsulation is to hide complexity, and to limit need for specific domain expertises. 
+46. Do invest time in selecting the best names for component libraries classes functions and data members.
+47. Do recognise difficulties in making name selection as a strong indicator of a weakness in design concept or decomposition.
+48. Don't use acronyms or short forms in names.
+49. Don't write functions that are much longer than the number of lines visible in the editing window. 
+50. Do write short file and class header comments reference links to design details.
 
 
