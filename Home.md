@@ -29,7 +29,7 @@ The frequent absence of an agreed, consistent and collective approach to C++ dev
 
 My hope is that _teams_ or _organizations_ or _technical quality managers_ will read and cherry-pick the [dos and don'ts](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) to arrive at a consensus view and define and adopt their own _quality checklist_ in this way. This rarely arises spontaneously as it is difficult, and is almost never fully formed at the outset of a project _when it is most valuable_. A enactable _quality checklist_ ought to be far more attainable with clear explanation of rationale (this wiki) and a reference project that gives examples to clarify meaning and demonstrate effect.
 
-Teams can apply their guidance by doing peer-reviews at frequent intervals, or as mandatory step in core development process (e.g. at check-in time). This will promote a sense of professionalism, collective interest, and team pride. That in itself will drive quality up, costs down, and lead to predictability benefits, by managing hidden levels of technical debt.
+Once done, teams can apply their own guidance by doing peer-reviews at frequent intervals, or as mandatory step in their core development process (e.g. at check-in time). This will promote a sense of professionalism, collective interest, and team pride. That in itself will drive quality up, costs down, and lead to predictability benefits, by managing hidden levels of technical debt.
 
 Be aware that you should _not_ expect to see examples of _every_ new feature of the C++ language here, or indeed the visual studio tooling. For that, consult the literature!
 
