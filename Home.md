@@ -35,4 +35,4 @@ Be aware that you should _not_ expect to see examples of _every_ new feature of 
 
 ## Acknowledgments
 
-I wish to prominently acknowledge _**spimple.hpp**_ which I have included here (unchanged and including license and copyright statements of the author, Andrey Upadyshev) This is distributed under GPL 1.0 and took my own efforts to code the PIMPL idiom to another level. 
+I wish to prominently acknowledge _**spimple.hpp**_ which I have included here (_almost_ unchanged and including license and copyright statements of the author, Andrey Upadyshev) This is distributed under GPL 1.0 and took my own efforts to code the PIMPL idiom to another level. 
