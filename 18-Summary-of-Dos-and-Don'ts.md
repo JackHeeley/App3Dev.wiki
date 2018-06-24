@@ -83,3 +83,4 @@
 81. Do take time to study STL features and use patterns, with emphasis on containers and algorithms.
 82. Do take time to study and understand templates, so you can read and follow STL implementations.
 83. Do use precompiled header as a place to disable C++ Core false positives and unwanted warnings. 
+84. Do apply a logging strategy that is not locked to a specific logger implementation.
