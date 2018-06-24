@@ -84,3 +84,5 @@
 82. Do take time to study and understand templates, so you can read and follow STL implementations.
 83. Do use precompiled header as a place to disable C++ Core false positives and unwanted warnings. 
 84. Do apply a logging strategy that is not locked to a specific logger implementation.
+85. Do consider the dos and don'ts from "Effective Modern C++".
+
