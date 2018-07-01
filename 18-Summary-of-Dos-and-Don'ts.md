@@ -88,4 +88,7 @@
 86. Do use precompiled header as a place to disable C++ Core false positives and unwanted warnings. 
 87. Do apply a logging strategy that is not locked to a specific logger implementation.
 88. Do consider all the dos and don'ts from "Effective Modern C++".
+89. Do keep records and make regular (e.g. quarterly quality reports) giving trends in test coverage, peer review results and bugs found.
+90. Do regularly assess quality reports and use them to attend to any systematic process weakeness they indicate.
+91. Do occasionally assess quality reports to reconsider value of sub-classification of issues to identify common causes. 
 
