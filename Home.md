@@ -21,9 +21,8 @@ This is a training aid. What you get out of it corresponds to what you put in by
  
 The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork and re-use. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++, to build predictable quality solutions. 
 
-This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. 
-
-This final [page](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) can act as an **enabler**, so that a team or organization is able to discuss quality factors _effectively_ (in context, using this project code and wiki as a reference). 
+### Quality Checklist
+This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. This final [page](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) can act as an **enabler**, so that a team or organization is able to discuss quality factors _effectively_ (in context, using this project code and wiki as a reference). 
 
 The frequent absence of an agreed, consistent and collective approach to C++ development in development teams is a leading cause of quality failure, and a genuine source of friction in some teams. I believe that the apparent congenital incapability or unwillingness of developers to agree on _virtually anything_ is only part of the problem. We should recognize that smart human beings don't respond well to constraints being imposed, and that specific technical measures are bound to be contentious and difficult material. This work is intended as a mitigation of this difficulty.
 
