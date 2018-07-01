@@ -44,7 +44,7 @@
 42. Don't choose a flat architecture, but do balanced decomposition, in some depth, to _less-than-five_ guidelines.
 43. Do watch for emerging trends in interface counts and complexity.
 44. Do establish early how language and tools (eg namespaces and libraries) will act as containers for architectural components.
-45. Don't forget that goal of encapsulation is to hide complexity, and to limit need for specific domain expertises. 
+45. Don't forget that goal of encapsulation is to hide complexity, and to limit (localize) need for specific domain expertises. 
 46. Do invest time in selecting the best names for component libraries classes functions and data members.
 47. Do recognise difficulties in making name selection as a strong indicator of a weakness in design concept or decomposition.
 48. Don't use acronyms or short forms in names.
