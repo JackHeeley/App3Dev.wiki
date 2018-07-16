@@ -18,6 +18,6 @@ Look now at the internal impl classes in any of the spimpl objects. These rely h
 
 In these circumstances (enclosed and localized in a pimpl) the continued use of raw pointers is safe enough, a logical choice, and quite possibly the only option available. 
 
-The exception mentioned in the last paragraph of the smart pointer description is the _device_ class (function parameter frames). _Device_ has no modern c++ clients (except for its own unit test). In fact the only client for _device_ is the **private impl** of _cd_rom_device_ which derives from _device_ using inheritance. This client code uses legacy API's, so legacy style is a more natural choice for the _device_ API. In _device_ reuse situations, a similar argument would still apply. Because the only reason for _device_ to expose modern c++ parameter frames is general _guidance_, it makes sense to consider context, and relax this rule here.
+The exception mentioned in the last paragraph of the smart pointer description is the _device_ class (function parameter frames). _Device_ has no modern c++ clients (except for its own unit test). In fact the only client for _device_ is the **private impl** of _cd_rom_device_ which derives from _device_ using inheritance. This client code uses legacy API's, so legacy style is a more natural choice for the _device_ API. In _device_ reuse situations, a similar argument would still apply. Because the only reason for _device_ to expose modern c++ parameter frames is general _guidance_ 'rule', it makes more sense to consider context, and relax this rule here.
 
 
