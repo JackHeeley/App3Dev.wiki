@@ -1,9 +1,9 @@
 # Welcome to the App3Dev wiki!
 
 ### This code is a quality reference for writing modern c++.
-In stating this I use the word _quality_ in the sense that the material presented here conforms _to an acceptable degree for training purposes_ with published best practice.  
+I use the word _quality_ in the sense that the material presented here conforms _to an acceptable degree for training purposes_ with published best practice.  
 
-By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where they have been improved upon, and uses some C++17 constructs. By _'best pactice'_ I mean that I have carefully consulted the following sources for guidance, and have relied on my own experience to assess and apply it:
+By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where they have been improved upon, and uses some C++17 constructs. By _'best pactice'_ I mean that I have selected and consulted the following sources for expert guidance, and have relied on my own experience to assess and apply it:
 
 * Visual C++ in Visual Studio 2017, Microsoft online help 
 * Effective Modern C++, Scott Meyers
@@ -12,17 +12,17 @@ By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where th
 
 I make no further claims about the code. My hope is that clear, browsable self-contained and complete examples of current advice (paradigms and idioms) are more helpful in this form, than as fragmented uncompiled extracts in books, or examples embedded in more complex scenarios. The App3Dev code, and explanations in this wiki can save you time getting up to speed if you find that you are a bit behind the recent developments in C++.
 
-The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues and the reasons I choose to highlight are my own subjective choices, and arise from career long experience of typical difficulties encountered in real projects.
+The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues I choose to discuss, and the reasoning I choose to highlight, are my own subjective choices, but they arise from career long experience of very typical weaknesses frequently encountered in real projects. 
 
 Whatever you background, this solution brings together all the elements you need to get a quick start on a professional C++ assignment using Visual Studio 2017.
 
 ## Goal of this work
-This is a training aid. What you get out of it corresponds to what you put in by way of study and assessing what you see.
+This is a training aid. What you get out of it matches what you put in. Study, and critically assess what you see.
  
 The Wiki works though a set of subjects that indicate how to produce more _hygenic_ and more _shareable_ solutions, that encourage and support effective teamwork and re-use. This is a very practical measure to optimise life-cycle costs. It does this by indicating how to exploit the best of available programming tools, and the most effective version of C++, to build predictable quality solutions. 
 
 ### Quality Checklist
-This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. This final [page](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) can act as an **enabler**, so that a team or organization is able to discuss quality factors _effectively_ (in context, using this project code and wiki as a reference). 
+This Wiki builds up to (and provides supporting argument for) a list of **dos and don'ts** provided as a conclusion. This final [page](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts) can act as an **enabler**, so that a team or organization is able to discuss and agree their own quality factors _more effectively_ (in context, using this project code and wiki as a reference). 
 
 The frequent absence of an agreed, consistent and collective approach to C++ development in development teams is a leading cause of quality failure, and a genuine source of friction in some teams. What sometimes seems to be a congenital inability or unwillingness of developers to agree on _virtually anything_ is no excuse to accept failure here. We should recognize that intelligent human beings don't respond well to constraints being imposed, and that specific technical measures are bound to be contentious and difficult material. This work is intended as a mitigation of this difficulty.
 
