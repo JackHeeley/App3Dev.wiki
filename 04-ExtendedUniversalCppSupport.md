@@ -13,7 +13,7 @@ _device_discoverer_  is parameterized by supplying an INTERFACE_CLASS_GUID and m
 
 Note the (currently unused) presence of _utf8::convert::from_guid_ method in utf8_convert.cpp. This is preparation for replacing this Windows specific GUID parameter with a std::string. That is necessary but insufficient step towards the ambition to use ISO++17 compiler option to build SampleProgram.
 
-_cd_rom_device_ builds a set of features which are limited to the purpose stated above. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
+_cd_rom_device_ builds a set of features which are limited to the purpose of this sample. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
 
 _device_, as implemented by App3Dev, offers only synchronous device access (asynchronous device i/o has been dropped since App2Dev days). This is because modern C++ _standard futures_ offer an easier way to build asynchronous behaviour.
 
