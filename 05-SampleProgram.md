@@ -3,7 +3,7 @@
 SampleProgram is a windows console application project that builds and integrates the features of this solution.
 
 ## Features
-SampleProgram consists of _main_ _ripper_ and _tray_door_lock_ _main_ is the main program and entrypoint that uses _ripper_ to create an ISO 9660 image of any CDROM/DVD media found in the drive.
+SampleProgram consists of _main_ _ripper_ and _tray_door_lock_. _main_ is the main program and entrypoint that uses _ripper_ to create an ISO 9660 image of any CDROM/DVD media found in the drive.
 
 _ripper_ demonstrates RAII paradigm by locking the cdrom tray door, and unlocking it on all return paths. 
   
