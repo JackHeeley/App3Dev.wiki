@@ -3,12 +3,12 @@
 SampleProgram is a windows console application project that builds and integrates the features of this solution.
 
 ## Features
-SampleProgram consists of - _cd_rom_device_ a concrete device to access CDROM/DVD, and _main_ - the main program and entrypoint that uses _cd_rom_device_ to create an ISO 9660 image of any CDROM/DVD media found in the drive.
+SampleProgram consists of _main_ _ripper_ and _tray_door_lock_ _main_ is the main program and entrypoint that uses _ripper_ to create an ISO 9660 image of any CDROM/DVD media found in the drive.
 
-_main_ demonstrates RAII paradigm by locking the cdrom tray door, and unlocking it on all return paths. 
+_ripper_ demonstrates RAII paradigm by locking the cdrom tray door, and unlocking it on all return paths. 
   
 ## Limitations
-_cd_rom_device_ builds a set of features which are limited to the purpose stated above. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
+TODO: move this wiki paragraph elsewhere: _cd_rom_device_ builds a set of features which are limited to the purpose stated above. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
 
 The main program makes _fixed_ _hard coded_ selection of the **_first_** physical cdrom drive found in the system at runtime. It logs to a _fixed_ _hard coded_ log file called **"ripper.log"**, and creates an iso image file in the _fixed_ _hard coded_ location **"cdrom_image.iso"**.
 
