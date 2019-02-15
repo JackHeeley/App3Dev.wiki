@@ -10,7 +10,7 @@ _ripper_ demonstrates RAII paradigm by locking the cdrom tray door, and unlockin
 ## Limitations
 The main program makes _fixed_ _hard coded_ selection of the **_first_** physical cdrom drive found in the system at runtime. It logs to a _fixed_ _hard coded_ log file called **"ripper.log"**, and creates an iso image file in the _fixed_ _hard coded_ location **"cdrom_image.iso"**.
 
-The main program currently makes no effort to show progress during a read operation that may take many minutes. During this time the system is under heavy memory load and may become temporarily unresponsive. Hint: _cd_rom_device::get_image()_ issues one large blocking synchronous read operation to the underlying kernel device. While this is optimal for efficiency, it offers no opportunity to maintain a progress member, which could be interrogated by a std::future for the purpose of showing progress to the user. This is an easy enhancement for you to attempt as an exercise.
+The main program currently makes no effort to show progress during a read operation that may take many minutes. During this time the system is under heavy memory load and may become temporarily unresponsive. Hint: _cd_rom_device::get_image()_ issues one large blocking synchronous read operation to the underlying kernel device. While this is optimal for efficiency, it offers no opportunity to maintain a progress tracking value, which could be interrogated by a std::future for the purpose of showing progress to the user. This is an easy enhancement for you to attempt as an exercise.
 
 Large dvd images can exceed the virtual address space available to the 32-bit build binaries. In these circumstances an exception will be reported (to the console).
 
