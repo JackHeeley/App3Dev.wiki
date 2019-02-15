@@ -15,5 +15,3 @@ Test coverage is _adequate_ (~50%) not better. Some test sequences use eject and
 Some (read image) tests have been commented out so that tests can be run quickly and frequently. Before check-in I also run the sample program, and mount and inspect the image file it makes. I do this and run all unit tests for all 4 build configurations (release and debug, x86 and x64).
 
 Be aware that using mount to inspect the image file, only works for certain CDROM formats. Other formats will be reported as 'corrupt' ISO 9660 images. This doesn't indicate that the file was not read correctly.
-
-_utf8_assert.hpp is currently replicated in every unit test project. It isn't settled yet where best to put it._
