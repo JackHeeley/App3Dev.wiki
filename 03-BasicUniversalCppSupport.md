@@ -14,7 +14,9 @@ Various character encoding 'standards' have been offered to C/C++ programmers at
 When applying the utf8 everywhere paradigm on a platform (such as windows) that uses a different native character set, native system calls have to be wrapped and encapsulated and translation utilities are needed. For these purposes _spimpl_ and _utf8_convert_ objects are provided. 
 
 _Spimpl_ has a wider purpose and has been applied widely in this solution to isolate (platform dependent) implementation code from client code, allowing both or either to change independently from the other.
- 
+
+_Utf8_assert_ is supplied so that utf8 everywhere programmers can make use of Microsoft's standard unit test framework.
+
 Finally _utc_timestamp_ is provided to support file logging with a consistent timezone treatment.
  
 The source code comments explain these library elements in more detail, and provide links to reference material. 
