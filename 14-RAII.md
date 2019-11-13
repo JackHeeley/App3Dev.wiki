@@ -2,17 +2,17 @@
 
 Details of where, how and points of special interest relating to [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) are supplied here.
 
-RAII has a strange power to confound all explanation, until you 'get it'. After that point you wonder why. I found because its such a trivial concept I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key to a deeper truth. 
+RAII has a strange power to confound all explanation, until you suddenly 'get it'. After that point you wonder what the fuss was about. I found that, because its such a trivial concept, I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key to a deeper truth. 
 
 But essentially RAII really only means that objects should own and manage their resources in line with their lifetime. Duuh. I'd add one more rule of guidance to class design so that we have:
 
    * Allocate resources in constructors
-   * Favour stateless class objects, or at least _always available_ methods
+   * _Favour stateless class objects, or at least "always available" methods_
    * Deallocate resources in destructors
 
 What's cool is that as direct consequence of this, objects going out of scope _either at end of execution block or by exception throwing_ just clean themselves up, without any need for additional code to manually track and hard code a special defence.
 
-You will find this guidance applied universally in App3Dev. However pay particular attention to the internal helper class _TrayDoorLock_ in _main.cpp_. Somehow (for me at least) restoring a system device mechanical state on all return paths helped me get over the confusion and doubts I initially harboured about RAII... _If only it were true_!
+You will find this guidance applied universally in App3Dev. However pay particular attention to the internal helper class _TrayDoorLock_ in _main.cpp_. Somehow (for me at least) restoring a system device mechanical state on all return paths helped me get over the confusion and doubts I initially harboured about RAII... _If only that were true_! There is a "gotcha" here.
 
 ### Notes
 
