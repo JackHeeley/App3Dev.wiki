@@ -23,12 +23,12 @@ If you inspect the .hpp files for these objects you will find
 
    `///<remarks> with default copy, move and compare support.</remarks>`
 
-   `spimpl::impl_ptr<impl> impl_;`
+   `spimpl::unique_impl_ptr<impl> pimpl;`
 
 This is encapsulation via a private unique pointer to an internal class. Refer to [the spimpl author's own blog](http://oliora.github.io/2015/12/29/pimpl-and-rule-of-zero.html) for a definitive description. This should make the code and concept more readily accessible. Thereafter, the half dozen examples I provide here show both [rule-of-five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming)) and rule-of-zero classes being given the spimpl treatment.
 
 ### Notes
-1. Some C++ Core Guidelines warnings are reported against the _spimpl.hpp_ header (in some situations). It appears to me that std::forward is unable to track _noexcept_ qualifiers, and that this unavoidably leads to false (or true) positives. I've given this point _some_ attention, but can't claim to have found any rigorously correct treatment. Offending warnings have been disabled in the interest of reporting clean builds with my own code base. _All such instances of disabling warnings should always be peer reviewed and assessed with a consensus view._
+1. Some C++ Core Guidelines warnings are reported against the _spimpl.h_ header (in some situations). It appears to me that std::forward is unable to track _noexcept_ qualifiers, and that this unavoidably leads to false (or true) positives. I've given this point _some_ attention, but can't claim to have found any rigorously correct treatment. Offending warnings have been disabled in the interest of reporting clean builds with my own code base. _spimpl.hpp_ is a wrapper for _spimpl.h_ that preserves the original header unedited. _All such instances of disabling warnings should always be peer reviewed and assessed with a consensus view._
 
 2. Notice that rule-of-five and rule-of-zero apply to the encapsulated internal impl class, but when rule-of-five applies it doesn't spill over into more boiler plate code being needed in the exposed bridging class. This might not be what you initially expect. Don't be tempted to provide unnecessary code.
 
