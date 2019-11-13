@@ -20,5 +20,5 @@ In these circumstances (enclosed and localized in a pimpl) the continued use of 
 
 The exception mentioned in the last paragraph of the smart pointer description is the _device_ class (function parameter frames). _Device_ has no modern c++ clients (except for its own unit test). In fact the only client for _device_ is the **private impl** of _cd_rom_device_ which derives from _device_ using inheritance. This client code uses legacy API's, so legacy style is a more natural choice for the _device_ API. In _device_ reuse situations, a similar argument would still apply. The only reason for _device_ to expose modern c++ parameter frames is the general _guidance_ 'rule', so in this case it makes more sense to consider context, relax the rule, and do the sensible thing here. 
 
-This is an example of how _in general_ the guidance provided here should be adopted _as a good default approach_, but should not be adhered to _ideologically_ especially when the motivating issues are _not dominating_ in a particular situation.
+This is an example of how _in general_ the guidance provided here should be adopted _as a good default approach_, but should not be adhered to _ideologically_ especially when the motivating arguments are _not dominating_ in a particular situation.
 
