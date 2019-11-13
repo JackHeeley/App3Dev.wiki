@@ -22,7 +22,7 @@ Decomposition of applications into dll's (or static libraries) is an appropriate
 
 Unit tests exercise and prove the dll components (to a reasonable standard for sample code).
 
-Test driven development requires both to be in place when projects start, and for test cases to expand as the deliverable code is produced.
+Test driven development requires both of the above to be in place when projects start, and for test cases to expand as the deliverable code is produced.
 
 Setting up Visual Studio projects to attain these goals is sometimes more difficult and time consuming than you might expect. Having a clean working example, as reference, is meant to offer help and encouragement to stick to the task of structuring your solution and test setup _at the very start_.
 
