@@ -10,10 +10,12 @@ Each of these provides a(n extensible) test bed to exercise and demonstrate part
 The unit tests make use of a header _utf8_assert.hpp_ which wraps microsoft assert, and allows the utf8 everywhere paradigm to be extended to standard unit tests, built in the othodox way, using the Microsoft unit test framework.
 
 ## Limitations
-Some tests will fail if the system has no optical media device (or none attached). Some tests may fail if the device doesn't have a motor or a lock mechanism on the tray. If there is a spring mechanism, you may need to close the door by hand after an eject during some test sequences.
+1. Test coverage is _appropriate_ (much less than 100%). This is consistent with the _test driven_ approach of _extending_ coverage as and when it is found wanting. 
 
-Test coverage is _adequate_ (~50-80%) . Some test sequences use eject and load, and that might not be supported on every CDROM device. After eject/load the system can decide data is stale and may not be quick to trust the 'swapped' media content. Depending on test sequence this may stress a subsequent test. Most sensitive tests attempt waits and retries, but this might not be good enough on all systems. All tests should pass if run individually. Run all tests, and then re-run failed tests before you draw a final conclusion.
+2. Some tests will fail if the system has no optical media device (or none attached). Some tests may fail if the device doesn't have a motor or a lock mechanism on the tray. Some test sequences use eject and load, and that might not be supported on every CDROM device. If there is a spring mechanism, you may need to close the door by hand after an eject during some test sequences.
 
-Some (read image) tests have been commented out so that tests can be run quickly and frequently. Before check-in I also run the sample program, and mount and inspect the image file it makes. I do this and run all unit tests for all 4 build configurations (release and debug, x86 and x64).
+3. After eject/load the system can decide data is stale and may not be quick to trust the 'swapped' media content. Depending on test sequence this may stress a subsequent test. Most sensitive tests attempt waits and retries, but this might not be good enough on all systems. All tests should pass if run individually. Run all tests, and then re-run failed tests before you draw a final conclusion.
 
-Be aware that using mount to inspect the image file, only works for certain CDROM formats. Other formats will be reported as 'corrupt' ISO 9660 images. This doesn't indicate that the file was not read correctly.
+4. Some (read image) tests have been commented out so that tests can be run quickly and frequently. Before check-in I also run the sample program, and mount and inspect the image file it makes. I do this and run all unit tests for all 4 build configurations (release and debug, x86 and x64).
+
+5. Be aware that using mount to confirm/inspect the image file integrity, only works for certain CDROM formats. Other formats will be reported as 'corrupt' ISO 9660 images. This doesn't indicate that the file was not read correctly.
