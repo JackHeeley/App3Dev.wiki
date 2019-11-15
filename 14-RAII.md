@@ -2,7 +2,7 @@
 
 Details of where, how and points of special interest relating to [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) are supplied here.
 
-RAII has a strange power to confound all explanation, until you suddenly 'get it'. After that point you wonder what the fuss was about. I found that, because its such a trivial concept, I stared at the simpler examples looking for the missing meat. I looked at more indirect examples and wondered if there was something in their obtuse approach that was key to a deeper truth. 
+RAII has a strange power to confound all explanation, until you suddenly 'get it'. After that point you wonder what the fuss was about. I found that, because its such trivial code, I stared at the simpler examples looking for the missing meat. I looked at more indirect examples, and wondered if there was a _deeper truth_ that I was missing.
 
 But essentially RAII really only means that objects should own and manage their resources in line with their lifetime. Duuh. I'd add one more rule of guidance to class design so that we have:
 
@@ -16,8 +16,8 @@ You will find this guidance applied universally in App3Dev. However pay particul
 
 ### Notes
 
-RAII is limited by needing an active program thread to unwind destructors. BUT when a process is signalled to stop, its threads are abandoned and give up their resources in a rather more abrupt fashion. This means that RAII can't _always_ be relied upon to restore system state. In this case the need to unlock the cdrom tray door, recover the cd, continue full service on this PC, is critical. An RAII approach simplifies unlock, but fails to address all paths. A SIGINT handler is also needed here. I've left this issue open as an exercise. Let it also be a warning about RAII limitations. The clue is in the name. RAII isn't meant to manage system state - the concept is _exclusively_ about resource (de-)allocation.
+RAII is limited by needing an active program thread to unwind destructors. BUT when a process is signalled to stop, its threads are abandoned and give up their resources in a rather more abrupt fashion. This means that RAII can't _always_ be relied upon to restore **system state**. In this case the need to unlock the cdrom tray door, recover the cd, continue full service on this PC, is critical. An RAII approach simplifies unlock, but fails to address all paths. A SIGINT handler is also needed here. I've left this issue open as an exercise. Let it also be a warning about RAII limitations. 
 
-That being said, it has come to be more generally used as an approach to _do the "right thing"_ in all program paths, recognizing that exceptions might be thrown, either now or _in a later revision_ of code. The example _thread_RAAI_ that you can find in the **SampleProgram** shows how the RAII pattern can be applied as an elegant resolution to a wider set of problems.
+The clue is in the name. RAII isn't meant to manage system state - the concept was _originally_ about resource (de-)allocation. That being said, it has since come to be more generally used as an approach to _do the "right thing"_ in all program paths, recognizing that exceptions might be thrown, either now or _in a later revision_ of code. The example _thread_RAAI_ that you can find in the **SampleProgram** shows how the RAII pattern can be applied as an elegant resolution to a wider set of problems.
 
-To add a final twist to the story, _cd_rom_device_ also performs a speculative unlock in its destructor, which is another case of _false_ RAII. This is equally ineffective as a strategy to handle ctrl+c or ctrl+break situations, and (with TrayDoorLock present) it is also redundant code. I've left this issue open for emphasis.
+To add a final twist to our story, _cd_rom_device_ also performs a redundant and speculative unlock in its destructor as a failsafe. This is another case of _false_ RAII. It is equally ineffective as a strategy to handle ctrl+c or ctrl+break situations, and since TrayDoorLock was concieved and added, it is also redundant code. I've left this issue open for emphasis.
