@@ -16,7 +16,7 @@ C++ Core guidance has been introduced by using static analysers (ruleset Microso
 
 ## Top Quality Factors (from my personal experience)
 * [Deal with cross-cutting issues](https://github.com/JackHeeley/App3Dev/wiki/08-Deal-with-cross-cutting-issues)
-* Structure and Modularity Guidance
+* [Structure and Modularity Guidance](https://github.com/JackHeeley/App3Dev/wiki/09-Structure-and-modularity)
 * Commenting and Naming Guidance
 * Portability and Reusability Guidance
 * Testing and Coding Guidance
