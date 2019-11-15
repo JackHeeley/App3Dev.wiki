@@ -19,7 +19,7 @@ C++ Core guidance has been introduced by using static analysers (ruleset Microso
 * [Structure and Modularity Guidance](https://github.com/JackHeeley/App3Dev/wiki/09-Structure-and-modularity)
 * [Commenting and Naming Guidance](https://github.com/JackHeeley/App3Dev/wiki/10-Commenting-and-naming)
 * [Portability and Reusability Guidance](https://github.com/JackHeeley/App3Dev/wiki/11-Portability-and-reusability)
-* Testing and Coding Guidance[Testing and Coding Guidance](https://github.com/JackHeeley/App3Dev/wiki/12-Testing-and-coding)
+* [Testing and Coding Guidance](https://github.com/JackHeeley/App3Dev/wiki/12-Testing-and-coding)
 * [Develop and apply your own quality checklist](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts)
 
 ## Top Language Factors (from external expert advice)
