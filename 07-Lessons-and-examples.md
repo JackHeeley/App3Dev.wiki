@@ -15,7 +15,7 @@ These points make up my own selection of the most important factors that affect 
 C++ Core guidance has been introduced by using static analysers (ruleset Microsoft All Rules) in advisory way, and adjusting code (and coding style) over time. Some warnings have been explicitly supressed with pragmas. These have been assessed and accepted (by me alone, without benefit of peer review).
 
 ## Top Quality Factors (from my personal experience)
-* [Deal with cross-cutting issues](https://github.com/JackHeeley/App3Dev/wiki/08-Deal with cross-cutting issues/)
+* [Deal with cross-cutting issues](https://github.com/JackHeeley/App3Dev/wiki/08-Deal-with-cross-cutting-issues)
 * Structure and Modularity Guidance
 * Commenting and Naming Guidance
 * Portability and Reusability Guidance
