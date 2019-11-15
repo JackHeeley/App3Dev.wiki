@@ -17,15 +17,16 @@ C++ Core guidance has been introduced by using static analysers (ruleset Microso
 ## Top Quality Factors (from my personal experience)
 * [Deal with cross-cutting issues](https://github.com/JackHeeley/App3Dev/wiki/08-Deal-with-cross-cutting-issues)
 * [Structure and Modularity Guidance](https://github.com/JackHeeley/App3Dev/wiki/09-Structure-and-modularity)
-* Commenting and Naming Guidance
-* Portability and Reusability Guidance
-* Testing and Coding Guidance
+* [Commenting and Naming Guidance](https://github.com/JackHeeley/App3Dev/wiki/10-Commenting-and-naming)
+* [Portability and Reusability Guidance](https://github.com/JackHeeley/App3Dev/wiki/11-Portability-and-reusability)
+* Testing and Coding Guidance[Testing and Coding Guidance](https://github.com/JackHeeley/App3Dev/wiki/12-Testing-and-coding)
+* [Develop and apply your own quality checklist](https://github.com/JackHeeley/App3Dev/wiki/18-Summary-of-Dos-and-Don'ts)
 
 ## Top Language Factors (from external expert advice)
-* Use PIMPL pattern/paradigm to encapsulate object implementation
-* Use RAII pattern/paradigm to ensure clean up on all return paths
-* Favour smart pointers and avoid raw pointers
-* Understand and favour STL containers and algorithms _to unlock the full power of the language_
-* Adopt C++ Core Guidelines
+* [Use PIMPL pattern/paradigm to encapsulate object implementation](https://github.com/JackHeeley/App3Dev/wiki/13-PIMPL)
+* [Use RAII pattern/paradigm to ensure clean up on all return paths](https://github.com/JackHeeley/App3Dev/wiki/14-RAII)
+* [Favour smart pointers and avoid raw pointers](https://github.com/JackHeeley/App3Dev/wiki/15-Smart-and-raw-pointers)
+* [Understand and favour STL containers and algorithms _to unlock the full power of the language_](https://github.com/JackHeeley/App3Dev/wiki/16-STL-Containers-and-Algorithms)
+* [Adopt C++ Core Guidelines](https://github.com/JackHeeley/App3Dev/wiki/17-C---Core-Guidelines)
 
-### These factors are the subject of wiki pages
+### These factors are the subject of the remaining wiki pages
