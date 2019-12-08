@@ -36,6 +36,3 @@ This is encapsulation via a private unique pointer to an internal class. Refer t
 
 The special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_ where _logger_ is a header only class providing an interface pattern. Because of that fact, the file_logger inheritance relationship with logger is also exposed to view in the _file_logger_ header.
 
-
-
-
