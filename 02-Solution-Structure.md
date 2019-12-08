@@ -27,7 +27,7 @@ All code targets Windows 7 through Windows 10, and builds for both 32- and 64-bi
    * should be implemented in a platform independent way
    * should not need expertise in multiple technical domains
 
-A common goal of development is to have easily portable business logic, and a business logic domain that can be understood and maintained without the need to first acquire platform implementation expertise. In this sample _business logic_ is exemplified by main.cpp. This code aspires towards exclusively using pure ansi c++17 with STL/gsl. It is supported by a reusable functional library providing a standardized way to perform logging, structured exception handling, and unit testing, all following the _utf8 everywhere_ paradigm. Additionally it uses another functional library offering kernel mode device access, and a memory mapped file concept.
+A common goal of development is to have easily portable business logic, and a business logic domain that can be understood and maintained without the need to first acquire platform implementation expertise. In this sample _business logic_ is the SampleProgram project. This project is built with the '/std:c++17' compiler setting (ensuring strict adherance to ISO c++17). It employs STL and gsl, and follows the _utf8 everywhere_ paradigm. It is supported by a reusable functional library providing a standardized way to perform logging, structured exception handling, and unit testing. Additionally it uses another functional library, offering cdrom device access and a memory mapped file concept.
 
 ## Support Logic
 ### design constraints
@@ -35,7 +35,7 @@ A common goal of development is to have easily portable business logic, and a bu
    * should offer domain services that are likely to be reusable 
    * should reflect a balanced approach to structuring the overall solution
 
-The support logic is supplied here as dlls containing objects which are isolated from their clients using the [PIMPL idiom.](https://en.wikipedia.org/wiki/Opaque_pointer) In theory this decouples business logic clients from support logic dll's allowing either to be modified and replaced independently of the other. In this case, no great effort has been taken to test that theory with this code base, but I expect it to hold true for code _built with the same tooling and project settings_.
+The support logic is supplied here as dlls containing objects which are isolated from their clients using the [PIMPL idiom.](https://en.wikipedia.org/wiki/Opaque_pointer) In theory this decouples business logic clients from support logic dll's allowing either to be modified and replaced independently of the other. In this case, no great effort has been taken to test that theory with this code base, but I expect it to hold true for code _built with the same tooling and project settings_. In any event these measures assist portability by defending the business logic from the impacts of platform differences (strong encapsulation of operating system specific code).
 
 ## Test Logic
 ### design constraints
@@ -47,7 +47,7 @@ The tests are structured in dlls that are named after the deliverable components
 
 ## Other Notes
 ### Encapsulation
-Note that the principle of encapsulating (windows) platform specific code within "impl" parts of code generally applies, but the problem of isolation of platform dependent code is larger than this factor alone, largely due to convenience of including system headers, and cascade effects. Because platform independence isn't critical here, I haven't always gone the full distance here, _but do please notice how close it is._
+Note that the principle of encapsulating (windows) platform specific code within "impl" parts of code generally applies, but the problem of isolation of platform dependent code is larger than this factor alone, largely due to convenience of including system headers, and cascade effects. A case in point is the GUID reference for device interfaces (which was a windows type parameter in earlier versions of library API's). 
 
 Notice also that the PIMPL approach creates a boundary inside which an implementation can comfortably adopt platform character encoding, provided it adheres to utf8-everywhere at its interface (including the exceptions it throws). This clear and practical programming rule is more acheivable than laboriously wrapping every system call (e.g. in the way that _utf8::assert.hpp_ does).
 
