@@ -28,4 +28,4 @@ The proportion of project code that can be classified as 'client code' of course
 
 **Client code should not make direct calls to operating system specific functions, _or include system specific headers_. Instead encapsulate these in an object or objects that expose a _pure ISO C++17 STL/gsl and UTF-8 everywhere_ interface.**
 
-_N.B. Visual studio has compiler setting that can check and enforce pure ISO C++17 for parts of your solution. I have used these settings in this sample (after addressing earlier design compromises)._
+_N.B. Visual studio has compiler setting that can check and enforce pure ISO C++17 for parts of your solution. I have used this settings in the SampleProgram project (and addressed earlier design compromises to achieve this goal)._
