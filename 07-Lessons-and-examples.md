@@ -1,6 +1,6 @@
 # Lessons and examples
 
-To managers and accountants: Investing in tools is investing in people. Consider the cost of _not_ authorizing purchase of a Visual Studio license. It sends a very strong "you are not worth it" message to your most values professionals. 
+A message to managers and accountants: Investing in tools is investing in people. Consider the cost of _not_ authorizing purchase of a Visual Studio license. It sends a very strong "you are not worth it" message to your most values professionals. 
 
 To experienced C/C++ programmers: I recommend you **do not underestimate** what it takes to learn modern C++ _on the job_. Don't do it. Train and study away from business pressure. 
 
