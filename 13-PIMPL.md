@@ -34,5 +34,7 @@ This is encapsulation via a private unique pointer to an internal class. Refer t
 
 3. Notice that inheritance relationships are interesting! The relationship is (almost) not expressed at all between exposed bridging pimpl classes, which are usually individually self-contained. However the derived impl class inherits from the exposed bridging pimpl class of its parent. How else? The parent impl is fully enclosed encapsulated. Look at _cd_rom_device_ and _device_ for an example of this.
 
-The special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_ where _logger_ is a header only class providing an interface pattern. Because of that fact, the file_logger inheritance relationship with logger is also exposed to view in the _file_logger_ header.
+4. Notice that _device_type_directory_ is a SINGLETON, not a full PIMPL, but shares the design concept of bridging to an inner impl class to encapsulate the platform logic.
+
+The big special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_ where _logger_ is a header only class providing an interface pattern. Because of that fact, the file_logger inheritance relationship with logger is also exposed to view in the _file_logger_ header.
 
