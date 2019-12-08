@@ -17,7 +17,7 @@ If your goal is to minimize _life-cycle cost_ and to maximize _quality_ then you
 
 This is where structure and modularity assessment comes in. If you assess the structure and modularity of your implementation _e.g. by peer review_ you will have a measure of a factor that correlates with good analysis and design.
  
-To do this you need some guidance to differentiate good structure/modularity from bad. Below I propose a few candidates, that are cheap and easy to monitor.
+To do this you need some guidance to differentiate good structure/modularity from bad. Below I propose a few candidates, that are cheap and easy to monitor. They do not necesarily predict good quality, but low scores are suggestive of bad quality, and simply by attending to an assessment/measurement you should gain some insight. 
 
 ## Predictive factors for lifecycle cost and quality
 
