@@ -10,7 +10,10 @@ _device_type_directory_ is a singleton look-up table (std::map) to relate a plaf
 
 The availability of these features in this library makes the building of _cd_rom_device_ (in the sample program) very easy to write, use, follow and maintain. This arises partly because the extended library approach achieves a good level of _'complexity encapsulation'_. Much of that is down to discipline of applying the PIMPL idiom in widespread fashion.
 
-## Limitations
+## Remarks and Limitations
+
+On Windows, if you know that the optical drive has been mounted, you of course could rip it with less code simply by using E.g. deviceName = "\\\\.\\X:" where X is the drive letter for a known mounted volume. But this library code demonstrate how your user mode code can find and access _any_ windows kernel mode device driver, that registers a PnP name in the approved manner, and how you can select and combine the low level features that the device driver exposes to user space, into logical features for your program.
+
 _cd_rom_device_ builds a set of features which are limited to the purpose of this sample. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
 
 _device_, as implemented by App3Dev, offers only synchronous device access (asynchronous device i/o has been dropped). This is because modern C++ offers a more general way to build asynchronous behaviour (_standard threads_) that addresses a broader set of objectives (see SampleProgram main.cpp for an example).
