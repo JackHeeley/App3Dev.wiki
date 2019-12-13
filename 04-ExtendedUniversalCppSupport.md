@@ -12,7 +12,7 @@ The availability of these features in this library makes the building of _cd_rom
 
 ## Remarks and Limitations
 
-On Windows, if you know that the optical drive has been mounted, of course could rip it with less code, simply by using E.g. deviceName = "\\\\\\\\.\\\\X:" where X is the drive letter for a known mounted volume. But this library code is intended to demonstrate how a user mode program can find, enumerate and access _any_ windows kernel mode device driver, that registers a PnP name in the approved manner, and how you can select and combine the low level features that the device driver exports to user space, and exploit them in a modular way to build logical features that are useful for the business logic of your program.
+On Windows, if you know that the optical drive has been mounted, of course you could 'rip' it with less code, simply by using E.g. deviceName = "\\\\\\\\.\\\\X:" where X is the drive letter for a known mounted volume. But this library code is intended to demonstrate how a user mode program can find, enumerate and access _any_ windows kernel mode device driver, provided that it registers a PnP name in the orthodox way, (e.g. WDM drivers use IoRegisterDeviceInterface), and how you can filter and combine the low-level features that such a device driver exports into user space, and exploit them to build logical features that are tailored to the exact needs of your program.
 
 _cd_rom_device_ builds a set of features which are limited to the purpose of this sample. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
 
