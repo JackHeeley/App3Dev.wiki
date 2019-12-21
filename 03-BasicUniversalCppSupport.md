@@ -4,7 +4,7 @@ Maximizing use of ISO C++17 with STL/gsl is a huge step towards being able to wr
  
 Those engaged upon large and truly portable edifices in c++ might also want to consider _**Boost**_. But for many purposes this has an unattractive attendant cost. Boost is huge, needs an even greater training investment to master. Hand deployment and configuration of development tools can lead to divergent tool-chains, and difficult integration issues. Alternatively (with boost _in-repo_) check-in/out times can be heavy, and workrounds can distort the optimal core development process efficiency of a team.
  
-All of the difficulties above are disposed of daily by lots of happy boosters everywhere, but unless you are using Boost professionally 24/7, it will be difficult to acquire and keep your skills up to scratch. For small-to-medium projects, rather than going for it all (learning ISO C++14 or 17 STL, gsl _and_ Boost), there is a (slightly) less demanding alternative. 
+All of the difficulties above are disposed of daily by lots of happy boosters everywhere, but unless you are using Boost professionally 24/7, it will be difficult to acquire and keep your skills up to scratch. For small-to-medium projects, rather than going for it all (learning ISO C++17 STL, gsl _and_ Boost), there is a (slightly) less demanding alternative. 
 
 A _minimum portable support set_, allowing practical ISO C++17 solutions to be built, can be combined with additional _home-grown_ support libraries that target technologies that the solution uses. This _minimum portable support set_ is what the **BasicUniversalCppSupport** dll aims to provide.
  
