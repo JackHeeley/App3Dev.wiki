@@ -1,4 +1,4 @@
-# Step by step guidance for getting started with App3Dev
+# Getting started with App3Dev
 
 **Step 1:** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
 
