@@ -19,9 +19,12 @@
 You are now ready to go! Depending on your experience you may need to study and learn the Visual Studio features and capabilities before you can use them to browse explore test and experiment with App3Dev. 
 
 ## HINTS for NOOBS! 
-Main menu ribbon _Build, Debug & Test_ tabs are an interesting place to start:
+Visual Studio main menu ribbon _Build, Debug & Test_ tabs are an interesting place to start:
 
 **Build/Batch Build/Select All/Clean** - deletes stuff that was previously and/or is partially built
 **Build/Batch Build/Select All/Build** - builds all of the solution components in all configurations
 **Debug/Start without Debugging** - runs the program (in a console window)
 **Test/Run All Tests** - runs all unit tests (in the current configuration)
+
+For CODE **SampleProgram/main.cpp** is the place to start reading.
+
