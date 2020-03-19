@@ -1,0 +1,26 @@
+# Step by step guidance for getting started with App3Dev
+
+**Step 1: ** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
+
+**Step 2:** When installing Visual Studio choose to include the _workload_ **Desktop Development with C++**
+
+**Step 3:** After installation, start Visual Studio, and from the start page choose **Clone or checkout code**
+
+**Step 4:** Click on GitHub, browse to **JackHeeley/App3Dev** and click the **Clone** button.
+
+**Step 5:** Once cloning is complete, select the Solution Explorer panel and switch to the App3Dev.sln view.
+
+**Step 6:** Right click on the project called **SampleProject** and select **Set as Startup project** from the menu. (SampleProject will then be shown in bold text).
+
+**Step 7:** Right click again on **SampleProject** and select **Build** from the menu. After building complete, the output window should show: 
+========== Build: 3 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+
+You are now ready to go! Depending on your experience you may need to study and learn the Visual Studio features and capabilities before you can use them to browse explore test and experiment with App3Dev. 
+
+HINTS for NOOBS! 
+Main menu ribbon _Build, Debug & Test_ tabs are an interesting place to start:
+
+**Build/Batch Build/Select All/Clean** - deletes stuff that was built, and maybe broke, ready for a full rebuild
+**Build/Batch Build/Select All/Build** - builds all of the solution components in all configurations
+**Debug/Start without Debugging** - runs the currently selected configuration of the program (in a console window)
+**Test/Run All Tests** - runs all of the unit tests (in the current configuration)
