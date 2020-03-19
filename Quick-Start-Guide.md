@@ -12,12 +12,13 @@
 
 **Step 6:** Right click on the project called **SampleProject** and select **Set as Startup project** from the menu. (SampleProject will then be shown in bold text).
 
-**Step 7:** Right click again on **SampleProject** and select **Build** from the menu. After building complete, the output window should show: 
+**Step 7:** Right click again on **SampleProject** and select **Build** from the menu. After building complete, the output window should show:
+ 
 ========== Build: 3 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
 
 You are now ready to go! Depending on your experience you may need to study and learn the Visual Studio features and capabilities before you can use them to browse explore test and experiment with App3Dev. 
 
-HINTS for NOOBS! 
+## HINTS for NOOBS! 
 Main menu ribbon _Build, Debug & Test_ tabs are an interesting place to start:
 
 **Build/Batch Build/Select All/Clean** - deletes stuff that was built, and maybe broke, ready for a full rebuild
