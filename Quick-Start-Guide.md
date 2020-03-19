@@ -21,7 +21,7 @@ You are now ready to go! Depending on your experience you may need to study and 
 ## HINTS for NOOBS! 
 Main menu ribbon _Build, Debug & Test_ tabs are an interesting place to start:
 
-**Build/Batch Build/Select All/Clean** - deletes stuff that was built, and maybe broke, ready for a full rebuild
+**Build/Batch Build/Select All/Clean** - deletes stuff that was previously and/or is partially built
 **Build/Batch Build/Select All/Build** - builds all of the solution components in all configurations
 **Debug/Start without Debugging** - runs the currently selected configuration of the program (in a console window)
 **Test/Run All Tests** - runs all of the unit tests (in the current configuration)
