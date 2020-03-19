@@ -1,6 +1,6 @@
 # Step by step guidance for getting started with App3Dev
 
-**Step 1: ** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
+**Step 1:** Download and install Visual Studio Community edition from **[Visual Studio](https://visualstudio.microsoft.com/downloads/)**
 
 **Step 2:** When installing Visual Studio choose to include the _workload_ **Desktop Development with C++**
 
