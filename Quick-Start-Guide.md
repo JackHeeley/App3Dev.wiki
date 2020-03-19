@@ -8,7 +8,7 @@
 
 **Step 4:** Click on GitHub, browse to **JackHeeley/App3Dev** and click the **Clone** button.
 
-**Step 5:** Once cloning is complete, select the Solution Explorer panel and switch to the App3Dev.sln view.
+**Step 5:** Once cloning is complete, select the Solution Explorer panel and switch from the _Folder View_ to the App3Dev.sln view (this is the more useful way to browse the solution).
 
 **Step 6:** Right click on the project called **SampleProject** and select **Set as Startup project** from the menu. (SampleProject will then be shown in bold text).
 
@@ -26,5 +26,5 @@ Visual Studio main menu ribbon _Build, Debug & Test_ tabs are an interesting pla
 **Debug/Start without Debugging** - runs the program (in a console window)
 **Test/Run All Tests** - runs all unit tests (in the current configuration)
 
-For CODE **SampleProgram/main.cpp** is the place to start reading.
+For CODE **SampleProgram/Source Files/main.cpp** is the place to start reading.
 
