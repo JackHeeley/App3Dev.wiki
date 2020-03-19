@@ -3,7 +3,7 @@
 This Wiki starts by describing App3Dev. To get started more directly refer to this [Quick Start Guide](https://github.com/JackHeeley/App3Dev/wiki/Quick-Start-Guide)
 
 ### This code is a quality reference for writing modern c++.
-I use the word _quality_ in the sense that the material presented here conforms _to an acceptable degree for training purposes_ with published best practice.  
+The word _quality_ here is used in the sense that the material presented here conforms _reasonably well for training purposes_ with published best practice. It doesn't mean that this code is superior in any absolute way to anybody else's work, or the only way to write c++. That being said it aims to be robust and reusable, and I hope it can help individuals and teams to start up quickly, and to head in the right direction. You are welcome to use it as a fully worked example, and are invited to reuse it in parts in your own projects. Just refer to disclaimers and terms in the license.
 
 By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where they have been improved upon, and uses some C++17 constructs. By _'best pactice'_ I mean that I have selected and consulted the following sources for expert guidance, and have relied on my own experience to assess and apply it:
 
