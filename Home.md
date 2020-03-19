@@ -1,6 +1,6 @@
 # Welcome to the App3Dev wiki! 
 
-This page starts by describing App3Dev. To get started more directly refer to [Quick Start Guide](https://github.com/JackHeeley/App3Dev/wiki/Quick-Start-Guide)
+This page starts by describing App3Dev. To get started more directly refer to this [Quick Start Guide](https://github.com/JackHeeley/App3Dev/wiki/Quick-Start-Guide)
 
 ### This code is a quality reference for writing modern c++.
 I use the word _quality_ in the sense that the material presented here conforms _to an acceptable degree for training purposes_ with published best practice.  
