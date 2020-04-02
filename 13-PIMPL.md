@@ -32,9 +32,11 @@ This is encapsulation via a private unique pointer to an internal class. Refer t
 
 2. Notice that rule-of-five and rule-of-zero apply to the encapsulated internal impl class, but when rule-of-five applies it doesn't spill over into more boiler plate code being needed in the exposed bridging class. This might not be what you initially expect. Don't be tempted to provide unnecessary code.
 
-3. Notice that inheritance relationships are interesting! The relationship is (almost) not expressed at all between exposed bridging pimpl classes, which are usually individually self-contained. However the derived impl class inherits from the exposed bridging pimpl class of its parent. How else? The parent impl is fully enclosed encapsulated. Look at _cd_rom_device_ and _device_ for an example of this.
+3. Notice that inheritance relationships are interesting! Inheritance relationships are (almost) not expressed at all between exposed bridging pimpl classes, as these are usually individually self-contained. After all PIMPL is intended to encapsulate and hide implementation details and this includes any inheritance relationship. However an impl class could feasibly need to inherit from a base class. It does this using the exposed bridging pimpl class of its base/parent. This again is reasonable after a moments thought. How else could it be done when the base impl is also fully enclosed encapsulated? Look at derived class _cd_rom_device_ and its base class _device_ for an example of this.
 
-4. Notice that _device_type_directory_ is a SINGLETON, not a full PIMPL, but it shares the design concept of bridging to an inner impl class to encapsulate the platform logic.
+4. Notice that _device_type_directory_ is a SINGLETON, not a full PIMPL, but it adopts the same design concept of bridging to an inner impl class, for the same reasons, namely to encapsulate platform dependent logic.
 
-The big special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_ where _logger_ is a header only class providing an interface pattern. Because of that fact, the file_logger inheritance relationship with logger is also exposed to view in the _file_logger_ header.
+The big special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_ where _logger_ is a header only class providing an INTERFACE pattern. Because of that fact, the file_logger inheritance relationship with logger is also exposed to view in the _file_logger_ header. 
+
+The advantage here is that its easy to unplug the _file_logger_ and plug-in (say) a _null_logger_, or perhaps build and switch over to using a (e.g. windows) _system_logger_. None of that would impact the logger client code which (in principle at least) won't even need to be recompiled. This is because all code logs exclusively using generic logging features - as offered by the logger interface (through the logger macros provided in _logger.hpp_).
 
