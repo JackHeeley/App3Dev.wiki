@@ -47,7 +47,7 @@ The tests are structured in dlls that are named after the deliverable components
 
 ## Other Notes
 
-### why "design _constraints_"?
+### Why "design _constraints_"?
 I have deliberately chosen this wording over the more obvious _design objectives_ to remind developers that such objectives are only attainable through constant attention and discipline. This is particularly important when working in teams. These bullet points offer _value_ which the chief architect (in this case me) has _elevated_ in his design. The code-base to date delivers that value, but that is always a fragile state of affairs. A single beguiling compromise (e.g. choosing the easiest and quickest path to reach a lesser objective) might easily lead to a situation where that value can no longer be exploited, with an attendant loss that is far greater than the win. For this reason, these bullet targets can best be viewed as _constraints_ on implementation choices.
 
 ### Encapsulation
