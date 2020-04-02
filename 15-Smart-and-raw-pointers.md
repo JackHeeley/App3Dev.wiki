@@ -10,7 +10,7 @@ _device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe co
 
 Refer to _logger_factory.hpp_ logger_factory.getInstance() is a static method that returns a std::shared_ptr<logger_interface> for logging purposes. This allows multiple clients to simultaneously reference an abstract logger, and to call the concrete logging methods that have been provided, with implementation method discovery occurring at runtime.
 
-Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit typesafe conversion and length checking taking place.
+Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the (ignored) TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with _implicit_ typesafe conversion and length checking taking place.
 
 In all the preceding circumstances raw pointers have been eschewed, in favour of safer smart pointer solutions. Moreover, _with just one exception_, the only raw pointers to be found outside pimpl classes are _const char*_ to zero terminated strings, as returned by functions such as std::exception.what(), or as required by utf8::assert::IsTrue(), IsFalse()... parameters _although with the latter cases, string literals are more common_.
 
