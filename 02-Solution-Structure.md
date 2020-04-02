@@ -47,8 +47,8 @@ The tests are structured in dlls that are named after the deliverable components
 
 ## Other Notes
 
-### design constraints?
-I have deliberately chosen this wording over the more obvious _design objectives_ to remind developers that such objectives are only attainable through constant attention and discipline. This is particularly important when working in teams. These bullet points offer _value_. The code-base to date delivers that value, but that is always fragile. A single beguiling compromise (e.g. choosing the easiest and quickest path to reach a lesser objective) might easily lead to a situation where that value can no longer be exploited, with an attendant loss that is far greater than the win. For this reason, these bullet targets can best be viewed as constraints on implementation choices.
+### design _constraints_?
+I have deliberately chosen this wording over the more obvious _design objectives_ to remind developers that such objectives are only attainable through constant attention and discipline. This is particularly important when working in teams. These bullet points offer _value_. The code-base to date delivers that value, but that is always fragile. A single beguiling compromise (e.g. choosing the easiest and quickest path to reach a lesser objective) might easily lead to a situation where that value can no longer be exploited, with an attendant loss that is far greater than the win. For this reason, these bullet targets can best be viewed as _constraints_ on implementation choices.
 
 ### Encapsulation
 Note that the principle of encapsulating (windows) platform specific code within "impl" parts of code generally applies, but the problem of isolation of platform dependent code is larger than this factor alone, largely due to convenience of including system headers, and cascade effects. A case in point is the GUID reference for device interfaces (which was a windows type parameter in earlier versions of library API's). 
