@@ -1,6 +1,6 @@
 # App3Dev What is it?
 
-App3Dev is the successor to App2Dev, _obviously!_ I developed App2Dev in stages between 1998 and 2005 in cpp98 as a reusable structured way to access windows kernel mode devices from user mode. The App2Dev content evolved to be an interesting set of features built around Windows PnP device (open/close/read/write/ioctl). One of these features, built originally for a CANbus monitor, supported pipelined hardware DMA directly into a user space memory mapped file. 
+App3Dev is the successor to App2Dev, _obviously!_ I developed App2Dev in stages between 1998 and 2005 in cpp98 as a reusable structured way to access windows kernel mode devices from user mode. The App2Dev content evolved to be an interesting set of features built around Windows PnP generic device methods (open/close/read/write/ioctl) as offered by the Win32 API. One of these features, built originally for a CANbus monitor, supported pipelined hardware DMA directly into a user space memory mapped file. 
 
 App2Dev therefore was for me a reasonably sized, familiar and reliable subject for a challenging modernisation exercise.
 
