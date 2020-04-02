@@ -16,5 +16,5 @@ On Windows, if you know that the optical drive has been mounted, of course you c
 
 _cd_rom_device_ builds a set of features which are limited to the purpose of this sample. It is in no way intended to expose the full functionality of the windows CDROM driver stack. Some CDROM devices do not support _lock_, _eject_ and _load_ by program.
 
-_device_, as implemented by App3Dev, offers only synchronous device access (asynchronous device i/o has been dropped). This is because modern C++ offers a more general way to build asynchronous behaviour (_standard threads_) that addresses a broader set of objectives (see SampleProgram main.cpp for an example).
+_device_, as implemented by App3Dev, offers only synchronous device access (asynchronous device i/o has been dropped). This is because modern C++ offers a more general way to build asynchronous behaviour (_std::async_) that addresses a broader set of objectives (see SampleProgram main.cpp for an example).
 
