@@ -8,7 +8,7 @@ Refer to _device_discoverer.hpp_ This is an spimpl class and (as with the other 
 
 _device_discoverer.hpp_ also uses a std::reference_wrapper<> to effect a safe copy of a unique_ptr to a container type (std::map) and thereby to transfer ownership of the map during default copy and move operations.
 
-Refer to _logger_factory.hpp_ logger_factory.getInstance() is a static method that returns a std::shared_ptr<logger_interface> for logging purposes. This allows multiple clients to simultaneously reference an abstract logger, and call the concrete logging methods that have been implemented, with discovery at runtime.
+Refer to _logger_factory.hpp_ logger_factory.getInstance() is a static method that returns a std::shared_ptr<logger_interface> for logging purposes. This allows multiple clients to simultaneously reference an abstract logger, and call the concrete logging methods that have been implemented, with method discovery at runtime.
 
 Refer to cd_rom_device.get_image() and memory_mapped_file.get_span() to see examples of gsl::span<T> being used to avoid passing a raw pointer and length as function parameters or return values. Refer also to UnitTestCdRomDevice.cpp and specifically the commented out TEST_METHOD(TestCdromDeviceReadImage). Here is an example of passing a std::vector as a gsl::span parameter with implicit typesafe conversion and length checking taking place.
 
