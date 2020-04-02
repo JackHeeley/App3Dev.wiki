@@ -94,4 +94,6 @@
 92. Do occasionally assess quality reports to reconsider value of sub-classification of issues to identify common causes. 
 93. Do consider check-in time as a compliance opportunity. Write-down and enforce your check-in process that uses a derivative of this quality guidance in the way that you find most acceptable and effective.
 94. Do consider periodic quality report dates as a compliance opportunity. Assess overall development process effectiveness critically at these points, to promote responsiveness in continuous improvement.
+95. Do configure warning levels and keep all builds clean (use #pragmas to explictly warning output where necessary)
+96. Do enable code analysis on build.
 
