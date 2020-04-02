@@ -37,7 +37,7 @@ This is encapsulation via a private unique pointer to an internal class. Refer t
 4. Notice that _device_type_directory_ is a SINGLETON, not a full PIMPL, but it adopts the same design concept of bridging to an inner impl class, for the same reasons, namely to encapsulate platform dependent logic.
 
 ### Special case
-A noteworthy special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_interface_ (a header only class providing an INTERFACE design pattern). Because of that fact, the _file_logger_ inheritance relationship with _logger_interface_ is also exposed to view in the _file_logger_ header. 
+A noteworthy special case here is _file_logger_ which, although it is pimpl, also implements a virtual base _logger_interface_ (a header only class providing an INTERFACE design pattern). As a consequence of the design pattern, the _file_logger_ inheritance relationship with _logger_interface_ is also exposed to view in the _file_logger_ header. 
 
-The advantage here is that its easy to unplug the _file_logger_ and plug-in (say) a _null_logger_, or perhaps build and switch over to using a (e.g. windows) _system_logger_. None of that would impact the logger client code which (in principle at least) won't even need to be recompiled. This is because all code logs exclusively using generic logging features - as offered by the logger interface (through the logger macros provided in _logger.hpp_).
+The advantage here is that its easy to unplug the _file_logger_ and plug-in (say) a _null_logger_, or perhaps build and switch over to using a (e.g. windows) _system_logger_. None of that would impact the logger client code which (in principle at least) won't even need to be recompiled. This is because all the code uses generic logging features offered by the logger macros provided in _logger.hpp_. These macros exclusively use the generic _logger_interface_ and never use specific derived logger class(es) directly. 
 
