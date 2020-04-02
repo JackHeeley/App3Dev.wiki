@@ -46,6 +46,10 @@ The support logic is supplied here as dlls containing objects which are isolated
 The tests are structured in dlls that are named after the deliverable components. Within these dlls the test cases are grouped in files that are named to match the deliverable files. The unit tests are named after the methods in the deliverable. utf8::assert allows unit tests to adopt the uft8-everywhere paradigm and this removes an important platform dependency. Test coverage is close to 50%, and 100% pass result is the expected outcome on all architectures.
 
 ## Other Notes
+
+### design constraints?
+I have deliberately chosen this wording over the more obvious _design objectives_ to remind developers that such objectives are only attainable by applying discipline. This is particularly important when working in teams. A single beguiling compromise (e.g. choosing the easiest and quickest path to reach a lesser objective) can easily lead to a situation where a much greater investment in care and attention already taken, is rendered useless at a stroke. 
+
 ### Encapsulation
 Note that the principle of encapsulating (windows) platform specific code within "impl" parts of code generally applies, but the problem of isolation of platform dependent code is larger than this factor alone, largely due to convenience of including system headers, and cascade effects. A case in point is the GUID reference for device interfaces (which was a windows type parameter in earlier versions of library API's). 
 
