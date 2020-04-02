@@ -6,7 +6,7 @@ Some examples of where, how and points of special interest are supplied in App3D
 
 Refer to _utc_timestamp.hpp_ which shows _erase_ and _std::find_if_ in combination to effect white space trimming.
 
-Refer to utf8_guid.hpp_ for an example of the famous [Erase%E2%80%93remove_idiom](https://en.wikipedia.org/wiki/Erase%E2%80%93remove_idiom).
+Refer to utf8_guid.hpp_ for an example of the famous [erase-remove idiom](https://en.wikipedia.org/wiki/Erase%E2%80%93remove_idiom).
 
 Slightly off topic title, but refer also to file_logger.cpp for example of an STL way to synchronize and serialize threads with std::lock_guard<std::mutex> lock(the_mutex);
 
