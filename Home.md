@@ -2,10 +2,12 @@
 
 This Wiki starts by describing App3Dev. To get started more directly refer to this [Quick Start Guide](https://github.com/JackHeeley/App3Dev/wiki/19-Quick-Start-Guide)
 
-### This code is a quality reference for writing modern c++.
-The word _quality_ here is used in the sense that the material presented here conforms _reasonably well for training purposes_ with published best practice. It doesn't mean that this code is superior in any absolute way to anybody else's work, or the only way to write c++. That being said it aims to be robust and reusable, and I hope it can help individuals and teams to start up quickly, and to head in the right direction. You are welcome to use it as a fully worked example, and are invited to reuse it in parts in your own projects. Just refer to disclaimers and terms in the license.
+You are invited to read through this wiki, and to build and run the code using visual studo community edition. The wiki can be scan read sequentially, and then used as a reference to illuminate the program code and its design. Look at the code and structure and the visual studio project setup as an example. Explore the dynamics (i.e. step through the tests using the debugger etc.) and experience what its like to be a c++ developer. Let me know what you think.
 
-By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where they have been improved upon, and uses some C++17 constructs. By _'best pactice'_ I mean that I have selected and consulted the following sources for expert guidance, and have relied on my own experience to assess and apply it:
+### This code is a quality reference for writing modern c++.
+The word _quality_ here is used in the sense that the material presented here conforms _reasonably well for training purposes_ with published best practice. It should be said that this doesn't mean that this code is necessarily better than anybody else's work, or bug free, or the ideal way to write c++. That being said it aims to be robust and reusable, and I hope it can help individuals and teams to start up quickly, and to head in the right direction. You are welcome to use it as a fully worked example, and are invited to reuse it in parts in your own projects. Just refer to disclaimers and terms in the license.
+
+ _'modern c++'_ in this context means this code recognizes the great steps that C++ has made recently as an evolving  programming language. This example avoids earlier C++ approaches where they have been improved upon, uses some C++17 constructs, and demonstrates some current best practice. By _'best pactice'_ I mean that I have selected and consulted the following sources for expert guidance, and have relied on my own experience to assess and apply it:
 
 * Visual C++ in Visual Studio 2019, Microsoft online help 
 * Effective Modern C++, Scott Meyers
@@ -14,7 +16,7 @@ By _'modern c++'_ I mean this code aims to avoid earlier C++ approaches where th
 
 I make no further claims about the code. My hope is that clear, browsable self-contained and complete examples of current advice (paradigms and idioms) are more helpful in this form, than as fragmented uncompiled extracts in books, or examples embedded in more complex scenarios. The App3Dev code, and explanations in this wiki can save you time getting up to speed if you find that you are a bit behind the recent developments in C++.
 
-The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues I choose to discuss, and the reasoning I choose to highlight, are my own subjective choices, but they arise from career long experience of very typical weaknesses frequently encountered in real projects. 
+The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues I choose to discuss, and the reasoning I choose to highlight, are my own subjective choices, but they arise from career long experience of tackling very typical weaknesses frequently encountered in real projects. 
 
 Whatever you background, this solution brings together all the elements you need to get a quick start on a professional C++ assignment using Visual Studio 2019.
 
