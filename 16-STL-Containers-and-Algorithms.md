@@ -2,7 +2,7 @@
 
 This is one of the key recommendations selected from the guidance literature referenced on the wiki [home page](https://github.com/JackHeeley/App3Dev/wiki). I've chosen to emphasise this specific recommendation with respect to STL because, unlike some other STL topics where you could feasibly "look it up", if you dont give some close attention to this topic, you will fail to recognize opportunities and/or fail to make proper use of one of the most powerful parts of STL. 
 
-Some examples of where, how and points of special interest are supplied in App3Dev, but not really very much. The nature of the code is such that std::string, std::vector<unsigned char> and std::map<int,std::string>> are the only containers that are made use of. Algorithms consequently aren't used heavily either. 
+Some examples of where, how and points of special interest are supplied in App3Dev, but not really very much. The nature of the code is such that std::string, std::vector<unsigned char> and std::map<int,std::string> are the only containers that are made use of. Algorithms consequently aren't used heavily either. 
 
 Refer to _utc_timestamp.hpp_ which shows _erase_ and _std::find_if_ in combination to effect white space trimming.
 
