@@ -8,6 +8,6 @@ Refer to _utc_timestamp.hpp_ which shows _erase_ and _std::find_if_ in combinati
 
 Refer to utf8_guid.hpp_ for an example of the so-called [erase-remove idiom](https://en.wikipedia.org/wiki/Erase%E2%80%93remove_idiom) used to delete all instances of a set of unwanted characters from a string.
 
-Slightly off topic for this page's title, refer also to file_logger.cpp for example of an raii way to synchronize and serialize threads using STL i.e. using _std::lock_guard<std::mutex> lock(the_mutex);_
+Slightly off topic for this page's title, refer also to file_logger.cpp for example of an raii way to synchronize and serialize threads using STL i.e. using std::lock_guard<std::mutex> lock(the_mutex);
 
 These modest examples, only hint at the power that is available in STL, but give a indication that cutting-and-pasting examples to satisfy a pressing need, is only every going to scratch the surface. Invest some training time here and get comfortable with the containers and algorithms provided in STL.
