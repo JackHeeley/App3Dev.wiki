@@ -12,7 +12,7 @@ When I considered this issue I settled on "UTF-8 everywhere" as a _**good way**_
  
 To fully understand the 'rules' that apply, look at [UTF-8 Manifesto](http://utf8everywhere.org/), and skip to _**10. How to do text on windows**_.
 
-Whats missing in the reference above, is that while the _**program**_ is good-to-go, the **_windows console_** still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to recofigure _Windows_ (the console output and stream buffering). This is not difficult, and to see how, look at [main.cpp](https://github.com/JackHeeley/App3Dev/blob/master/SampleProgram/Main.cpp).
+Whats missing in the reference above, is that while the _**program**_ is good-to-go, the **_windows console_** still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to recofigure _Windows_ (the console output and stream buffering). This is not difficult, and to see how, look at [utf8_console.cpp](https://github.com/JackHeeley/App3Dev/blob/master/BasicUniversalCppSupport/utf8_console.cpp).
 
 ## Provide wrapper objects for _exceptions_, _system errors_, _logging_ and _asserts_
 
