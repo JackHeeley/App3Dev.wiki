@@ -2,7 +2,7 @@
 ## Use UTF-8 everywhere
 The dominant cross-cutting factor is the selection of character-encoding. This factor has emerged over time because a range of options have been deployed, and improved upon, with no 'winner' or consensus between vendors or products ever arising. This leaves developers _spoiled for choice_, and stuck with it.
 
-The C++ language itself provides more than adequate support for any treatment of strings and character sets, but it remains neutral about choices. No recommendation that might help secure _**consistent character encoding**_ treatment is given.  There are pros and cons associated with every choice, and little chance that _anything_ you do, will match the choice made by another developer or vendor. This adds cost to sharing and borrowing code in the community. 
+The C++ language itself provides more than adequate support for any treatment of strings and character sets, but it remains agnostic about choices. No recommendation that might help secure _**consistent character encoding**_ treatment is given.  There are pros and cons associated with every choice, and little chance that _anything_ you do, will match the choice made by another developer or vendor. This adds cost to sharing and borrowing code in the community. 
 
 This is not a _little_ problem because _strings_, _exceptions_, _system errors_, _logging_, _operating system calls_, _console output_, and _unit test support_ are all sensitive to character-encoding choice. These are the _**cross-cutting issues**_ referred to in the page title. It means that there are more than half a dozen categories of places that are potentially impacted by character encoding mismatches. 
 
@@ -12,7 +12,7 @@ When I considered this issue I settled on "UTF-8 everywhere" as a _**good way**_
  
 To fully understand the 'rules' that apply, look at [UTF-8 Manifesto](http://utf8everywhere.org/), and skip to _**10. How to do text on windows**_.
 
-Whats missing in the reference above, is that while the _**program**_ is good-to-go, the **_windows console_** still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to recofigure _Windows_ (the console output and stream buffering). This is not difficult, and to see how, look at [utf8_console.cpp](https://github.com/JackHeeley/App3Dev/blob/master/BasicUniversalCppSupport/utf8_console.cpp).
+Whats missing in the reference above, is that while the _**program**_ is good-to-go, the **_windows console_** still uses windows **code page** to interpret strings that are sent to it. If you are not using ASCII you also have to reconfigure _Windows_ (the console output and stream buffering). This is not difficult, and to see how, look at [utf8_console.cpp](https://github.com/JackHeeley/App3Dev/blob/master/BasicUniversalCppSupport/utf8_console.cpp).
 
 ## Provide wrapper objects for _exceptions_, _system errors_, _logging_ and _asserts_
 
