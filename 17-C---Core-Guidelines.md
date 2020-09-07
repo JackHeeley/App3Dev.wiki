@@ -19,5 +19,5 @@ Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_
 
 All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
 
-Visual Studio version 16.4.2 is an improvement with respect to false positives, and the App3Dev warning disabling is currently oriented to this specific compiler version. If you are using a different version, the _clean build_ experience might be impaired.
+Visual Studio version 16.7.2 is an improvement with respect to false positives, and the App3Dev warning disabling is currently oriented to this specific compiler version. If you are using a different version, the _clean build_ experience might be impaired.
  
