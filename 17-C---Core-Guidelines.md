@@ -4,7 +4,7 @@ Details of where, how and points of special interest are supplied here. Firstly 
 
 You can (and probably should) research and understand how to use vcpkg to maintain your build environment (vcpkg is also on github), and thereby keep external build dependencies (like gsl) up-to-date in a controlled way. But this is an unreasonable burden for beginners, and would impact the "out-of-box" experience with App3Dev. 
 
-But to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.0.1) have simply been copied into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_) 
+But to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.0.1) have simply been copied into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
 
 Enabling code analysis at build and choosing Microsoft All Rules has been applied for all projects and all configurations in this solution. This applies all of the C++ Core Guidelines checks for all code.
 
