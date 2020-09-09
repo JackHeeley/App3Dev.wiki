@@ -1,10 +1,18 @@
 # Adopt C++ Core Guidelines
 
-Details of where, how and points of special interest are supplied here. Firstly note that the nuget Microsoft GSL package is now deprecated, and contains an obsolete gsl. The current Microsoft GSL (version 3.0.1 at time of writing) is available on github [here](https://github.com/microsoft/GSL) as a vcpkg managed package. 
+Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
-You can (and perhaps should) research and understand how to use vcpkg to maintain your build environment (vcpkg is also on github [here](https://github.com/microsoft/vcpkg)), and thereby keep external build dependencies (like gsl) up-to-date in a controlled way. 
+Firstly note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is now deprecated, and contains an obsolete gsl. The current Microsoft GSL (version 3.0.1 at time of writing) is available on github as a vcpkg managed package. 
 
-But I consider this to have an unreasonable impact on the "out-of-box" experience with App3Dev. So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.0.1) have simply been copied into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
+However vcpkg is not installed with Visual Studio 2019 Community Edition. 
+
+App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly dont want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
+
+So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.0.1) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
+
+If you use App3Dev as a template for your own work, I recommend reversing these steps out (delete the include/gsl directory tree, and use vcpkg). Choose a more opportune moment in time to do this! 
+
+Check [here](https://github.com/microsoft/vcpkg) and [here](https://github.com/microsoft/GSL) 
 
 Enabling code analysis at build and choosing the ruleset "Microsoft All Rules" has been applied to all projects and all configurations in this solution. This applies all of the C++ Core Guidelines checks for all code with every build.
 
