@@ -98,4 +98,5 @@
 96. Don't let builds report warnings (Fix code!)
 97. Do use #pragmas to explictly disable specific instances of particular warnings (after assessment, as last resort).
 98. Do enable code analysis on build.
+99. Do strongly favour passing input parameters as const reference.
 
