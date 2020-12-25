@@ -2,6 +2,12 @@
 
 Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
+I recommend that you refer to[CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)and 
+* find one you understand and agree with, then apply changes to your code to help you establish habit. Then 
+* find one you dont agree with and discuss it with other engineers. Finally 
+* find one you dont understand and research it until you do.  
+You can drive this process by looking at what Code Analysis identifies as dubious in your code base, but you can also read the guidelines. Repeat this exercise regularly to improve your coding practice.
+
 Firstly note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is now deprecated, and contains an obsolete gsl. The current Microsoft GSL (version 3.1.0 at time of writing) is available on github as a vcpkg managed package. 
 
 However vcpkg is not installed with Visual Studio 2019 Community Edition. 
@@ -25,7 +31,7 @@ Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_
 
 All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
 
-Visual Studio version 16.7.2 is an improvement with respect to false positives, and the App3Dev warning disabling is currently oriented to this specific compiler version. If you are using a different version, the _clean build_ experience might be impaired.
+Visual Studio versions are continually improving with respect to false positives, and the App3Dev warning disabling is currently oriented to  specific compiler version 16.8.3. If you are using a different version, the _clean build_ experience might be impaired.
 
 ## Use other static analysis tools
 
