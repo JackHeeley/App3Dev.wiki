@@ -1,5 +1,4 @@
 # Adopt C++ Core Guidelines 
-## (and other static analysis tools)
 
 Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
@@ -27,4 +26,12 @@ Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_
 All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
 
 Visual Studio version 16.7.2 is an improvement with respect to false positives, and the App3Dev warning disabling is currently oriented to this specific compiler version. If you are using a different version, the _clean build_ experience might be impaired.
+
+## Use other static analysis tools
+
+I first used lint in 1985 when porting an embedded operating system written in 'C'. You may want to enable it's successor _Clang-Tidy_. 
+This tool is available in Visual Studio (but requires compiler versions 16.9.311 or later). I have enabled it for the release build,
+and added a compile time warning message if you are running an "old" compiler. At time of writing 16.9.x is only available in _preview_
+but the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _see //LINT comments_ ).
+
  
