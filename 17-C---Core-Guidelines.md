@@ -2,7 +2,7 @@
 
 Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
-I recommend that you refer to[CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)and 
+I recommend that you refer to [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) and 
 * find one you understand and agree with, then apply changes to your code to help you establish habit. Then 
 * find one you dont agree with and discuss it with other engineers. Finally 
 * find one you dont understand and research it until you do.  
