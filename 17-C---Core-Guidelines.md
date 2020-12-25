@@ -1,4 +1,5 @@
-# Adopt C++ Core Guidelines ## (and other static analysis tools)
+# Adopt C++ Core Guidelines 
+## (and other static analysis tools)
 
 Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
