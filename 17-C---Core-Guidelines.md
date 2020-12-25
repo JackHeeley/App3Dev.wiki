@@ -2,13 +2,13 @@
 
 Details of where, how C++ Core Guidlines checks are applied, and points of special interest are supplied on this page. 
 
-Firstly note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is now deprecated, and contains an obsolete gsl. The current Microsoft GSL (version 3.0.1 at time of writing) is available on github as a vcpkg managed package. 
+Firstly note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is now deprecated, and contains an obsolete gsl. The current Microsoft GSL (version 3.1.0 at time of writing) is available on github as a vcpkg managed package. 
 
 However vcpkg is not installed with Visual Studio 2019 Community Edition. 
 
 App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly dont want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
 
-So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.0.1) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
+So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.1.0) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
 
 If you use App3Dev as a template for your own work, I recommend reversing these steps out (delete the include/gsl directory tree, and use vcpkg). Choose a more opportune moment in time to do this! Check [microsoft/vcpkg](https://github.com/microsoft/vcpkg) and [microsoft/GSL](https://github.com/microsoft/GSL) for instructions.
 
