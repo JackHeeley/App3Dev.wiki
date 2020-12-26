@@ -11,7 +11,7 @@ You can drive this process by looking at what Code Analysis identifies as dubiou
 
 Regarding how App3Dev applies GSL, first note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is *deprecated*, and contains an obsolete gsl. The current Microsoft GSL (version 3.1.0 at time of writing) is available on github as a vcpkg managed package.
 
-However vcpkg is not installed with Visual Studio 2019 Community Edition (while Nuget is)...enough said.
+However vcpkg is not installed with Visual Studio 2019 Community Edition (while Nuget is)... enough said.
 
 App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly dont want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
 
