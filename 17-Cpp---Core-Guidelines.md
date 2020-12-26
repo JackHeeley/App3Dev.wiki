@@ -13,7 +13,7 @@ Regarding how App3Dev applies GSL, first note that the Nuget Microsoft GSL packa
 
 However vcpkg is not installed with Visual Studio 2019 Community Edition (while Nuget is)... enough said.
 
-App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly dont want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
+App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly don't want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
 
 So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.1.0) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
 
@@ -36,7 +36,7 @@ Visual Studio versions are continually improving with respect to false positives
 
 ## Use other static analysis tools
 
-I first used lint in 1985 when porting an embedded operating system written in 'C'. It saved me weeks of time. You may want to enable its successor _Clang-Tidy_. This tool is available in Visual Studio (but requires compiler versions 16.9.311 or later to work properly). I have enabled it for the release build, and added a compile time warning message in case you are running an "old" compiler. This message explains that you can disable Clang-Tidy in the Code Analysis project settings if you are not ready to upgrade your tools.
+I first used lint in 1985 when porting an embedded operating system written in 'C' to build with a different compiler. It saved me weeks of time. You may want to enable lint's successor _Clang-Tidy_. This tool is available in Visual Studio (but requires compiler versions 16.9.311 or later to work properly). I have enabled it for the release build, and added a compile time warning message in case you are running an "older" compiler. This message explains that you can disable Clang-Tidy in the Code Analysis project settings, if you are not ready to upgrade your tools.
 
 At time of writing 16.9.x is only available in _preview_ but I have used it to ensure that the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _search for // NOLINT comments_ ).
 
