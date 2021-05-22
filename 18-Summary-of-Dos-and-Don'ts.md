@@ -12,7 +12,7 @@
 10. Do use encapsulation to hide complexity, and consider matching architectural components with domain expertise.
 11. Do adopt a balanced architecture with decomposition in layers (depth and width guided by less-than-five rule).
 12. Do apply PIMPL pattern to decouple client from implementation, and to allow each to change independently.
-13. Don't use Boost unless you really have a strong reason, and until you have considered alternatives.
+13. Don't use Boost without good reason, and until you have considered alternatives.
 14. Do identify cross-cutting issues and have a consistent response to them.
 15. Do use utf8-everywhere paradigm. 
 16. Do use RAII, and structured exception handling.
