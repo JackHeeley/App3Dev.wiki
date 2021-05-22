@@ -21,7 +21,7 @@
 19. Do set and track test coverage targets.
 20. Don't let platform dependencies limit portability of tests of business logic.
 21. Don't include platform headers in business logic code.
-22. Do use ISO C++17 with STL and GSL for business logic.
+22. Do use ISO C++17 (or latest) with STL and GSL for business logic.
 23. Do provide domain specific functional support libraries.
 24. Don't expect RAII techniques to restore system state (processes can be signalled to stop abruptly).
 25. Do develop unit tests in parallel with deliverable code.
