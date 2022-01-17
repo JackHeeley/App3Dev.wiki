@@ -9,7 +9,7 @@ The word _quality_ here is used in the sense that the material presented here co
 
  _'modern c++'_ in this context means this code recognizes the great steps that C++ has made recently as an evolving  programming language. This example avoids earlier C++ approaches where they have been improved upon, uses some C++17 constructs, and demonstrates some current best practice. By _'best pactice'_ I mean that I have selected and consulted the following sources for expert guidance, and have relied on my own experience to assess and apply it:
 
-* Visual C++ in Visual Studio 2019, Microsoft online help 
+* Visual C++ in Visual Studio 2022, Microsoft online help 
 * Effective Modern C++, Scott Meyers
 * Effective STL, Scott Meyers
 * C++core guidelines, Bjarne Stroustrup, Herb Sutter
@@ -18,7 +18,7 @@ I make no further claims about the code. My hope is that clear, browsable self-c
 
 The Wiki pages aim to shine light on the _design rationale_ of App3Dev and to share with you the _issues faced_ and the _reasons why_ I chose the particular responses that you see implemented here. Because this is training support, both the issues I choose to discuss, and the reasoning I choose to highlight, are my own subjective choices, but they arise from career long experience of tackling very typical weaknesses frequently encountered in real projects. 
 
-Whatever you background, this solution brings together all the elements you need to get a quick start on a professional C++ assignment using Visual Studio 2019.
+Whatever you background, this solution brings together all the elements you need to get a quick start on a professional C++ assignment using Visual Studio 2022.
 
 ## Goal of this work
 This is a training aid. What you get out of it matches what you put in. Study, and critically assess what you see.
