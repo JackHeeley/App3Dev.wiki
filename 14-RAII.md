@@ -2,7 +2,7 @@
 
 Details of where, how and points of special interest relating to [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) are supplied here.
 
-RAII is a jargon term for a technique that provides "scoped pairing" of operations. Generally you use a RAII object's destructor to ensure that an operation performed at construction time, is balanced by reversing the effect in the destructor. That way declaring a RAAI object in block scope will perform an operation (e.g. locking a mutex), and a corresponding operation (unlocking the mutex) is guaranteed to follow.
+RAII is a jargon term for a technique that provides "scoped pairing" of operations. Generally you use a RAII object's destructor to ensure that an operation performed at construction time, is balanced by reversing the effect in the destructor. That way declaring a RAII object in block scope will perform an operation (e.g. locking a mutex), and a corresponding operation (unlocking the mutex) is guaranteed to follow.
 
 What's cool is that as direct consequence of this, objects going out of scope _either at end of execution block or by exception throwing_ just clean themselves up, without any need for additional code to manually track and hard code a special defence.
 
