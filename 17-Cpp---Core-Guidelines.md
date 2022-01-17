@@ -11,7 +11,7 @@ You can drive this process by looking at what Code Analysis identifies as dubiou
 
 Regarding how App3Dev applies GSL, first note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is *deprecated*, and contains an obsolete gsl. The current Microsoft GSL (version 3.1.0 at time of writing) is available on github as a vcpkg managed package.
 
-However vcpkg is not installed with Visual Studio 2019 Community Edition (while Nuget is)... enough said.
+However vcpkg is not installed with Visual Studio 2022 Community Edition (while Nuget is)... enough said.
 
 App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly don't want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
 
@@ -32,13 +32,13 @@ Refer to _stdafx.h_ in test projects. A similar issue applies to _CppUnitTest.h_
 
 All other disabling of warnings are special cases where without the benefit of peer review I have assessed and made a judgment call that the warning is unwanted noise. 
 
-Visual Studio versions are continually improving with respect to false positives, and the App3Dev warning disabling is currently oriented to  specific compiler version 16.8.3. If you are using a different version, the _clean build_ experience might be impaired.
+Visual Studio versions are continually improving with respect to false positives, and the App3Dev warning disabling is currently oriented to  specific compiler version 17.0.5. If you are using a different version, the _clean build_ experience might be impaired.
 
 ## Use other static analysis tools
 
 I first used static analysis (lint in 1985) when porting an embedded operating system written in 'C' to build with a different compiler. It saved me weeks. You may want to enable lint's successor _Clang-Tidy_. This tool is available in Visual Studio (but requires compiler versions 16.9.311 or later to work properly). I have enabled it for the x64 release build, and added a compile time warning message in case you are running an "older" compiler. This message explains that you can disable Clang-Tidy in the Code Analysis project settings, if you are not ready to upgrade your tools.
 
-At time of writing 16.9.x is only available in _preview_ but I have used it to ensure that the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _search for // NOLINT comments_ ).
+At time of writing 17.0.5 is available and I have used it to ensure that the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _search for // NOLINT comments_ ).
 
 ## Use maximum static analysis all of the time
 
