@@ -8,7 +8,7 @@ App2Dev therefore was for me a reasonably sized, familiar and reliable subject f
 
 What App3Dev does is really _secondary_ to why it has been written. But to follow the arguments in this wiki you should know what it does and how this is achieved.
 
-### App3Dev is a VisualStudio 2019 project building a command line application
+### App3Dev is a VisualStudio 2022 project building a command line application
 
 The application makes a copy of any optical disk media found in the system's first enumerated DVD/CDROM drive. It writes this copy to a file. If the source is an ISO 9660 image, then the file copy will be mountable and burnable in its own right.
 
