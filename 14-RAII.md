@@ -18,4 +18,4 @@ To add a final twist to our story, _RAII_cd_exclusive_access_lock_ is also used 
 
 ### Limitations
 
-In this code, the most vexing open issue that cannot be managed with this approach, is program ab-end during debug sessions. Here it is perfectly possible that (if the program breaks with the CD-ROM/DVD tray locked, a reboot could be required to unlock it.
+In this code, the most vexing open issue that cannot be managed with this approach, is program ab-end during debug sessions. Here it is perfectly possible that (if the program breaks with the CD-ROM/DVD tray locked) a reboot could be required to unlock it.
