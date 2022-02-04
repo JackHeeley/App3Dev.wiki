@@ -6,7 +6,7 @@ This particular **Extended Support Library** example adds features needed to ach
 
 This library supplies _device_discoverer_ - a feature that allow kernel drivers for hardware to be identified on the system; and _device_ - an object presenting a generic representation of the basic interactions (open close seek read write and i/o control) that programs need when they interoperate with kernel devices. It also supplies (windows) memory mapped file support in _memory_mapped_file_ as an efficient way to provide and save a large data buffer. The memory mapped file feature avoids a large memory copy. _memory_mapped_file_ uses gsl::span as a modern c++ language way to represent the (single) memory buffer without resorting to widespread use of raw pointers. 
 
-_device_type_directory_ is a singleton look-up table (std::map) to relate a plaform agnostic way to reference a class of devices to the (Windows) platform specific GUID string form used.
+_device_type_directory_ is a [singleton](https://en.wikipedia.org/wiki/Singleton_pattern) look-up table (std::map) to relate a plaform agnostic way to reference a class of devices to the (Windows) platform specific GUID string form used.
 
 There are also two lock objects _RAII_cd_exclusive_access_lock_ and _RAII_cd_physical_lock_ supplied in headers.
 
