@@ -10,7 +10,7 @@ _device_type_directory_ is a [singleton](https://en.wikipedia.org/wiki/Singleton
 
 There are also two lock objects _RAII_cd_exclusive_access_lock_ and _RAII_cd_physical_lock_ supplied in headers.
 
-The availability of these features in this library makes the building of _cd_rom_device_ (in the sample program) very easy to write, use, follow and maintain. This arises partly because the extended library approach achieves a good level of _'complexity encapsulation'_. Much of that is down to discipline of applying the PIMPL idiom in widespread fashion.
+The availability of these features in this library makes the building of _cd_rom_device_ very easy to write, use, follow and maintain. This arises partly because the extended library approach achieves a good level of _'complexity encapsulation'_. Much of that is down to discipline of applying the PIMPL idiom in widespread fashion.
 
 ## Remarks and Limitations
 
