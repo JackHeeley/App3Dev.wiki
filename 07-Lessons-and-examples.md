@@ -27,4 +27,4 @@ C++ Core guidance has been introduced by using static analysers (ruleset Microso
 * [Use RAII pattern/paradigm to ensure clean up on all return paths](https://github.com/JackHeeley/App3Dev/wiki/14-RAII)
 * [Favour smart pointers and avoid raw pointers](https://github.com/JackHeeley/App3Dev/wiki/15-Smart-and-raw-pointers)
 * [Understand and favour STL containers and algorithms _to unlock the full power of the language_](https://github.com/JackHeeley/App3Dev/wiki/16-STL-Containers-and-Algorithms)
-* [Adopt C++ Core Guidelines](https://github.com/JackHeeley/App3Dev/wiki/17-Cpp-Core-Guidelines)
+* [Adopt C++ Core Guidelines](https://github.com/JackHeeley/App3Dev/wiki/17-Cpp---Core-Guidelines)
