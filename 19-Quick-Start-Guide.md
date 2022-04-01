@@ -24,6 +24,7 @@ Visual Studio main menu ribbon _Build, Debug & Test_ tabs are an interesting pla
 **Build/Batch Build/Select All/Clean** - deletes stuff that was previously and/or is partially built
 
 **Build/Batch Build/Select All/Build** - builds all of the solution components in all configurations
+
 BE PATIENT! A FULL BUILD WITH DEFAULT SETTINGS (FULL CODE ANALYSIS ENABLED) TAKES A LITTLE OVER 15 MINUTES TO COMPLETE (your time may differ)
 
 **Debug/Start without Debugging** - runs program (in a console window)
