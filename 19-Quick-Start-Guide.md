@@ -25,7 +25,7 @@ Visual Studio main menu ribbon _Build, Debug & Test_ tabs are an interesting pla
 
 **Build/Batch Build/Select All/Build** - builds all of the solution components in all configurations
 
-**BE PATIENT!** A full build of all counfigurations with default settings (which include a fuull code analysis with all GSL and Microsoft rules being checked on the x64 release build) currently takes about a quarter of an hour to complete. Your experience may differ. 
+**BE PATIENT!** A full build of all counfigurations with default settings (which include a full code analysis with all GSL and Microsoft rules being checked on the x64 release build) currently takes about a quarter of an hour to complete. Your experience may differ. 
 
 **Debug/Start without Debugging** - runs program (in a console window)
 
