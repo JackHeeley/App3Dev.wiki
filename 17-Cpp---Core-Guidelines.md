@@ -9,13 +9,13 @@ I recommend that you refer regularly to [CppCoreGuidelines](https://github.com/i
 
 You can drive this process by looking at what Code Analysis identifies as dubious in your code base, but you can also read the guidelines, as these explain not only what to do, but also why it is important. Repeat this exercise regularly to improve your coding practice.
 
-Regarding how App3Dev applies GSL, first note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is *deprecated*, and contains an obsolete gsl. The current Microsoft GSL (version 3.1.0 at time of writing) is available on github as a vcpkg managed package.
+Regarding how App3Dev applies GSL, first note that the Nuget Microsoft GSL package (used in early versions of App3Dev) is *deprecated*, and contains an obsolete gsl. The current Microsoft GSL (version 4.0.0 at time of writing) is available on github as a vcpkg managed package.
 
 However vcpkg is not installed with Visual Studio 2022 Community Edition (while Nuget is)... enough said.
 
 App3Dev audience includes beginners who might struggle with setting vcpkg up, and certainly don't want to be forced into taking unnecessary extra steps _before_ they can even assess their level of interest in the project material.
 
-So to streamline the "getting started" procedure for App3Dev, the required gsl headers (at version 3.1.0) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
+So to streamline the "getting started" procedure for App3Dev, the required gsl headers (current as of 28-12-2022) have simply been copied over into the App3Dev solution space and the (gsl) sub-directory has been added to the project include paths (See _**<Project> Properties -> C/C++ -> General -> Additional Include Directories**_). There are no libraries or linking steps required.
 
 If you use App3Dev as a template for your own work, I recommend reversing these steps out (delete the include/gsl directory tree, and use vcpkg). Choose a more opportune moment in time to do this! Check [microsoft/vcpkg](https://github.com/microsoft/vcpkg) and [microsoft/GSL](https://github.com/microsoft/GSL) for instructions.
 
