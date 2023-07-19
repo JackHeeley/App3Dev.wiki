@@ -38,7 +38,7 @@ Visual Studio versions are continually improving with respect to false positives
 
 I first used static analysis (lint in 1985) when porting an embedded operating system written in 'C' to build with a different compiler. It saved me weeks. You may want to enable lint's successor _Clang-Tidy_. This tool is available in Visual Studio (but requires compiler versions 16.9.311 or later to work properly). I have enabled it for the x64 release build, and added a compile time warning message in case you are running an "older" compiler. This message explains that you can disable Clang-Tidy in the Code Analysis project settings, if you are not ready to upgrade your tools.
 
-At time of writing 17.0.5 is available and I have used it to ensure that the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _search for // NOLINT comments_ ).
+At time of writing 17.6.4 is available and I have used it to ensure that the project code compiles clean (also with a few supressed warnings that have been assessed as acceptable. _search for // NOLINT comments_ ).
 
 ## Use maximum static analysis all of the time
 
