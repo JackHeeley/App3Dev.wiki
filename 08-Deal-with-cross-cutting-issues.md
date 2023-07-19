@@ -20,12 +20,12 @@ This decouples the implementation from the client code, and is a big help for so
 
 ## Avoid naked operating system calls
 
-My default ambition is to write _client code_ in pure ISO C++ 17, so that business logic source code is _platform neutral_. This makes it ready to be exploited outside the domain for which it was originally written, hosted and tested. This is a good deal less expensive than writing multi-platform code, but recognizes that re-use opportunities should not be discarded. Nine out of ten cases won't be ported anyway, so unless you know in advance, and target multiple platforms, this ambition is a reasonable one. Portability need not be attained in the fullest sense. We do however want to pull stuff out of our archives, and repurpose them quickly.
+My default ambition is to write _client code_ in pure ISO C++20, so that business logic source code is _platform neutral_. This makes it ready to be exploited outside the domain for which it was originally written, hosted and tested. This is a good deal less expensive than writing multi-platform code, but recognizes that re-use opportunities should not be discarded. Nine out of ten cases won't be ported anyway, so unless you know in advance, and target multiple platforms, this ambition is a reasonable one. Portability need not be attained in the fullest sense. We do however want to pull stuff out of our archives, and repurpose them quickly.
 
 **Platform neutral** source is a modest goal that can be met at modest cost when compared with writing fully portable source or binary. A lower training cost, low initial cost, low (but not zero) porting cost, and some duplicated testing and maintenance _if_ code is ported, is just a prudent form of _practical economy_.
 
 The proportion of project code that can be classified as 'client code' of course varies considerably depending on objectives that are set. In App3Dev the client code is small (just SampleProject), and you could be forgiven for missing the _discipline_ I'm advocating here. For emphasis, that advice is:
 
-**Client code should not make direct calls to operating system specific functions, _or include system specific headers_. Instead encapsulate these in an object or objects that expose a _pure ISO C++17 STL/gsl and UTF-8 everywhere_ interface.**
+**Client code should not make direct calls to operating system specific functions, _or include system specific headers_. Instead encapsulate these in an object or objects that expose a _pure ISO C++20 STL/gsl and UTF-8 everywhere_ interface.**
 
-_N.B. Visual studio has compiler setting that can check and enforce pure ISO C++17 for parts of your solution. I have used this settings in the SampleProgram project (and addressed earlier design compromises to achieve this goal)._
+_N.B. Visual studio has compiler setting that can check and enforce pure ISO C++20 for parts of your solution. I have used this settings in the SampleProgram project (and addressed earlier design compromises to achieve this goal)._
