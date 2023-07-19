@@ -1,10 +1,10 @@
 # Basic Support Library (less is more)
  
-Maximizing use of ISO C++17 with STL/gsl is a huge step towards being able to write reasonably portable and reusable applications across a range of platforms and architectures. 
+Maximizing use of ISO C++20 with STL/gsl is a huge step towards being able to write reasonably portable and reusable applications across a range of platforms and architectures. 
  
 You might also want to consider [Boost](https://www.boost.org/). However today's improved STL now includes much of what Boost used to provide, and if no other factors apply, avoiding multiple redundant coding options, is a persuasive argument against explicitly including Boost headers _as well_ these days.
 
-A _small support library_ will allow practical ISO C++17 solutions to be built, and can be combined with additional _home-grown_ support libraries that target technologies that the solution uses. This _small support library_ is what the **BasicUniversalCppSupport** dll aims to provide.
+A _small support library_ will allow practical ISO C++20 solutions to be built, and can be combined with additional _home-grown_ support libraries that target technologies that the solution uses. This _small support library_ is what the **BasicUniversalCppSupport** dll aims to provide.
  
 ## Features
 Various character encoding 'standards' have been offered to C/C++ programmers at historical points in time and for different platforms and environments. This issue affects all manner of language features. A [cross-cutting concern](https://en.wikipedia.org/wiki/Cross-cutting_concern) of having common ways to process _system error_, _exception message_, and _logging message_ texts has arisen, and is the factor that determines most of the content of this library. This issue has been resolved here using the _utf8 everywhere_ paradigm. The objects _error_context_, _logger_factory_, _file_logger_, _null_logger_, _logger_interface_ and _system_error_ exist because of this need.
